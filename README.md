@@ -1,93 +1,93 @@
 # Remote Cam
 
-**App Android libera per le telecamere YI Home: avvisi salvati sul telefono, diretta, niente pubblicità.**
+**A free Android app for YI Home cameras: alerts saved on your phone, live view, no ads.**
 
-[English](README.en.md) · [Scarica l'APK](../../releases/latest)
+[Italiano](README.it.md) · [Download the APK](../../releases/latest)
 
 <p>
-<img src="docs/avvisi.png" width="24%" alt="Elenco degli avvisi">
-<img src="docs/diretta.png" width="24%" alt="Sezione In diretta">
-<img src="docs/avviso.png" width="24%" alt="Un avviso con il video">
-<img src="docs/impostazioni.png" width="24%" alt="Impostazioni">
+<img src="docs/en/alerts.png" width="24%" alt="Alert list">
+<img src="docs/en/live.png" width="24%" alt="Live section">
+<img src="docs/en/alert.png" width="24%" alt="An alert with its video">
+<img src="docs/en/settings.png" width="24%" alt="Settings">
 </p>
 
-*Le immagini delle schermate sono dimostrative.*
+*Screenshots use demo images.*
 
-## Perché è nata
+## Why it exists
 
-Ho delle telecamere YI Home e volevo una cosa semplice: rivedere gli avvisi. Con l'app ufficiale, tra pubblicità e malfunzionamenti, era diventato difficile proprio questo.
+I own some YI Home cameras and wanted something simple: to look back at my alerts. Between ads and malfunctions, the official app had made exactly that difficult.
 
-Remote Cam è nata per rimettere al centro la funzione che serve davvero. Lavora in background, scarica foto e video degli avvisi e li **salva sul telefono**, così restano tuoi e si guardano anche senza rete. Il resto (diretta, notifiche, lingue) è arrivato di conseguenza.
+Remote Cam puts the feature that matters back at the centre. It works in the background, downloads each alert's photo and video and **saves them on your phone**, so they stay yours and play offline. Live view, notifications and languages followed from there.
 
-## Prima di iniziare: serve YI Home
+## Before you start: you need YI Home
 
-Remote Cam **non sostituisce del tutto l'app ufficiale** [YI Home](https://play.google.com/store/apps/details?id=com.ants360.yicamera.international), che resta necessaria per:
+Remote Cam **does not fully replace the official app**. [YI Home](https://play.google.com/store/apps/details?id=com.ants360.yicamera.international) is still required to:
 
-1. **creare l'account** YI, con email e password;
-2. **registrare le telecamere**: collegarle al Wi-Fi e associarle all'account;
-3. **vedere la diretta**: Remote Cam usa la libreria di collegamento contenuta in YI Home, che quindi va installata sullo stesso telefono almeno la prima volta.
+1. **create your YI account**, with an email and password;
+2. **register your cameras**: connect them to Wi-Fi and link them to the account;
+3. **watch live**: Remote Cam uses the connection library inside YI Home, so it must be installed on the same phone at least the first time.
 
-Poi entri in Remote Cam con la **stessa email e password** e trovi le tue telecamere. Funziona con qualsiasi account YI, non solo con quello di chi l'ha scritta. L'accesso con Google, Apple o altri servizi non è supportato.
+Then sign in to Remote Cam with the **same email and password** and your cameras appear. It works with any YI account. Signing in with Google, Apple or other services is not supported.
 
-## Cosa fa
+## Features
 
-- **Avvisi:** controlla ogni 1, 5, 15 o 30 minuti e salva foto e video. Filtri per giorno, telecamera e tipo; preferiti; riproduzione di seguito dei nuovi.
-- **In diretta:** video HD o SD, con audio, a schermo intero.
-- **Notifiche:** con la foto, attivabili telecamera per telecamera.
-- **Galleria:** i video vanno in `Movies/Remote Cam`, in copia unica. La cancellazione automatica è spenta finché non la attivi.
-- **18 lingue:** segue quella del telefono.
-- **Aggiornamenti:** quando esce una nuova versione l'app lo segnala e la installa con un tocco.
+- **Alerts:** checks every 1, 5, 15 or 30 minutes and saves photos and videos. Filter by day, camera and type; favourites; play new alerts back to back.
+- **Live:** full-screen HD or SD video with sound.
+- **Notifications:** with the photo, per camera.
+- **Gallery:** videos go to `Movies/Remote Cam`, one copy only. Automatic deletion is off until you enable it.
+- **18 languages**, following the phone's setting.
+- **Updates:** the app tells you about new versions and installs them with one tap.
 
-## Installare
+## Install
 
-1. Scarica l'APK dall'[ultima release](../../releases/latest) e aprilo sul telefono (Android 8 o successivo).
-2. Consenti l'installazione da questa fonte, se Android lo chiede.
-3. Entra con l'account YI Home e consenti notifiche e attività in background.
+1. Download the APK from the [latest release](../../releases/latest) and open it on your phone (Android 8 or later).
+2. Allow installation from this source if Android asks.
+3. Sign in with your YI Home account and allow notifications and background activity.
 
-Su Xiaomi, Redmi e Poco accendi anche **Avvio automatico** e togli le restrizioni della batteria, altrimenti il sistema può fermare il salvataggio.
+On Xiaomi, Redmi and Poco also enable **Autostart** and remove battery restrictions, or the system may stop saving.
 
 ## Privacy
 
-L'app parla solo con i server di YI, con le tue telecamere e con GitHub per cercare gli aggiornamenti. Nessuna statistica, nessun server intermedio. Le credenziali restano sul telefono, cifrate con una chiave protetta da Android.
+The app only talks to YI's servers, your cameras, and GitHub to look for updates. No analytics, no middleman server. Credentials stay on the phone, encrypted with a key protected by Android.
 
-## Limiti
+## Limits
 
-- Provata con telecamere **YI Home 2K Pro**. Altri modelli dello stesso account possono funzionare, ma non sono verificati.
-- Per ogni avviso si salva il video che YI mette a disposizione: la durata dipende dalla telecamera e dall'eventuale abbonamento.
-- Le telecamere con PIN non si vedono in diretta.
-- Usa il servizio di YI, che può cambiare o smettere di accettare altre app in qualsiasi momento.
+- Tested with **YI Home 2K Pro** cameras. Other models on the same account may work but are unverified.
+- Each alert's video is the one YI provides; its length depends on the camera and any subscription.
+- Cameras with a PIN cannot be watched live.
+- It relies on YI's service, which may change or stop accepting other apps at any time.
 
-## Per chi sviluppa
+## Development
 
-La logica è in Python e gira nell'app grazie a [Chaquopy](https://chaquo.com/chaquopy/); il guscio Android è in Java.
+The logic is Python running inside the app through [Chaquopy](https://chaquo.com/chaquopy/); the Android shell is Java. Code comments are in Italian.
 
-| Dove | Cosa fa |
+| Where | What it does |
 |---|---|
-| `app/src/main/python/yi_api.py` | Accesso, telecamere, avvisi, download |
-| `app/src/main/python/sync.py`, `store.py` | Sincronizzazione e archivio locale |
-| `app/src/main/python/live.py` | Protocollo della diretta |
-| `app/src/main/python/updater.py` | Aggiornamenti dalle release |
-| `app/src/main/python/web/index.html` | Interfaccia |
-| `app/src/main/python/lang/` | Traduzioni: la riga N corrisponde alla riga N di `it.txt` |
-| `app/src/main/java/` | Servizio, notifiche, decoder, installazione |
+| `app/src/main/python/yi_api.py` | Sign-in, cameras, alerts, downloads |
+| `app/src/main/python/sync.py`, `store.py` | Synchronisation and local archive |
+| `app/src/main/python/live.py` | Live view protocol |
+| `app/src/main/python/updater.py` | Updates from the releases |
+| `app/src/main/python/web/index.html` | Interface |
+| `app/src/main/python/lang/` | Translations: line N matches line N of `it.txt` |
+| `app/src/main/java/` | Service, notifications, decoders, installation |
 
-Prove, senza telefono né telecamere:
+Tests, with no phone or cameras needed:
 
     pip install cryptography pytest
     python -m pytest tests
 
-Per compilare apri la cartella in Android Studio. Correzioni alle traduzioni e segnalazioni su altri modelli sono benvenute.
+To build, open the folder in Android Studio. Translation fixes and reports about other models are welcome.
 
-**Pubblicare un aggiornamento:** cambia `appVersion` in `app/build.gradle.kts`, scrivi le novità in `NOVITA.md` e fai push su `main`. GitHub Actions compila, firma e pubblica l'APK. Servono i segreti `KEYSTORE_BASE64` e `KEYSTORE_PASSWORD` (alias `remotecam`); chi fa un fork usa una chiave propria e cambia `REPO` in `updater.py`.
+**Publishing an update:** change `appVersion` in `app/build.gradle.kts`, write the changes in `NOVITA.md` and push to `main`. GitHub Actions builds, signs and publishes the APK. It needs the `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD` secrets (alias `remotecam`); forks should use their own key and change `REPO` in `updater.py`.
 
-## Note legali
+## Legal notes
 
-Progetto indipendente e senza scopo di lucro: non è affiliato, approvato o sostenuto da YI Technology, Kami Vision o Xiaomi. I marchi appartengono ai rispettivi proprietari e sono citati solo per indicare la compatibilità.
+Independent, non-profit project, not affiliated with, endorsed or supported by YI Technology, Kami Vision or Xiaomi. Trademarks belong to their owners and are mentioned only to indicate compatibility.
 
-Il codice è scritto da zero per l'interoperabilità con telecamere di proprietà dell'utente. La repository e gli APK non contengono librerie, grafica o parti di programma copiate dall'app ufficiale: ci sono solo i nomi delle funzioni e i parametri del protocollo necessari a parlare con il servizio e con le telecamere. Usala solo con il tuo account e le tue telecamere, e valuta tu le condizioni d'uso del servizio YI.
+The code is written from scratch for interoperability with cameras the user owns. The repository and APKs contain no libraries, artwork or program code copied from the official app: only the function names and protocol parameters needed to talk to the service and the cameras. Use it only with your own account and cameras, and check YI's terms of service yourself.
 
-Se rappresenti il titolare dei diritti e qualcosa non va, apri una issue: rispondo volentieri.
+If you represent the rights holder and something is wrong, please open an issue.
 
-## Licenza
+## Licence
 
 [MIT](LICENSE) · **CrossRoad LAB**
