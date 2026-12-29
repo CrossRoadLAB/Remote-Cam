@@ -1,0 +1,131 @@
+Türkçe
+YI Home uygulamasındaki hesabınla giriş yap.
+Parola
+Hesap bölgesi
+Otomatik bul
+Avrupa
+Amerika Birleşik Devletleri
+Asya
+Giriş yap
+Giriş yapılıyor
+Parola yalnızca YI sunucularına gönderilir. Oturum süresi dolunca yeniden giriş için telefonda şifreli bir kopyası kalır.
+Uyarılar
+Canlı
+Kameralar
+Ayarlar
+Yeni uyarıları ara
+Android, ekran kapalıyken kaydetmeyi durdurabilir.
+Arka planda izin ver
+Bildirimler Android ayarlarında kapalı.
+Aç
+Yenileri izle (%s)
+Görüldü işaretle
+Öncekileri göster
+Tümü
+Hepsi
+Favoriler
+Bugün
+Dün
+Çevrimdışı
+Çevrimiçi
+Uyarı yok
+%s saat %s
+Hiç güncellenmedi
+Az önce güncellendi
+%s dk önce güncellendi
+Son güncelleme: %s
+Güncelleniyor
+Uyarılar indiriliyor
+İlk seferde birkaç dakika sürebilir.
+Burada uyarı yok
+Filtreleri kaldırmak için kameraya yeniden dokun veya Hepsi'ni seç.
+Bir kamera bir şey algıladığında bu sayfada görürsün.
+Bu hesapta kamera yok.
+Canlı izle
+Bu kameranın bildirimleri
+Kayıtlı uyarılar: %s
+Bildirimler
+Her yeni olayda fotoğraflı bir uyarı
+Bildirimi dene
+Dene
+Son kaydedilen fotoğrafla gelir
+Android ayarlarında kapalı
+Kontrol aralığı
+Telefon boştayken Android bunu yaklaşık 10 dakikaya uzatabilir
+%s dk
+Videolar yalnızca Wi-Fi'de
+Fotoğraflar her zaman indirilir
+Videoları Galeri'ye kaydet
+Dosyalar'da Movies/Remote Cam içinde
+Otomatik silme
+Eski uyarıları Galeri'den de siler. Favoriler her zaman kalır
+Asla
+%s gün sonra
+Kullanılan alan
+Dil
+Otomatik
+Hesap
+Çıkış yap
+sürüm %s
+Kapat
+Önceki
+Sonraki
+Favori
+Tam ekran
+Paylaş
+Galeri'ye kaydet
+Sil
+Videoyu indir
+Yeniden dene
+Bu video tam ekran oynatıcıda açılır.
+Video henüz telefonda değil.
+YI bu uyarı için video sağlamadı.
+Fotoğraf yok
+Bu uyarının fotoğrafı ve videosu Galeri dahil telefondan silinsin mi?
+Çıkış yapılsın mı? Kayıtlı uyarılar telefonda kalır.
+Onayla
+İptal
+Hareket
+Kişi
+Yüz
+Ağlama
+Olağandışı ses
+Araç
+Hayvan
+Kapı zili
+Düşme
+Paket
+Uyarı
+Fotoğraf %s / %s
+Video %s / %s
+Deneme bildirimi
+Kamera uyarıları böyle gelecek.
+Ağa ulaşılamıyor
+YI sunucusu hata verdi (%s)
+YI girişi reddetti (kod %s). E-posta, parola ve bölgeyi kontrol et.
+Kameraya bağlanılıyor
+Bağlandı, video bekleniyor
+Kamera yanıt vermiyor. Açık ve Wi-Fi'ye bağlı olduğunu kontrol et.
+Kamera internete bağlı değil.
+Bu kamerayı çok fazla kişi izliyor.
+Bağlantı kesildi (kod %s).
+Bağlandı ama video gelmiyor.
+Kamera parolayı reddetti.
+Kamera yayını kapattı: başka biri izliyor olabilir.
+Bu kameranın PIN'i var: burada izlemek için YI uygulamasından kaldır.
+Canlı izlemek için telefona resmi YI Home uygulamasını da kur, sonra buraya dön.
+Telefon bu videoyu açamıyor
+Dosya henüz indirilmedi
+Galeri'ye kaydedildi, Remote Cam albümü
+Kaydedilemedi
+Kamera uyarıları kaydediliyor
+Ses
+Önce resmi YI Home uygulamasıyla hesabı oluştur ve kameraları kaydet.
+Yeni sürüm %s
+Güncelle
+Daha sonra
+Güncellemeleri denetle
+Uygulama güncel
+Güncelleme indiriliyor
+Remote Cam'in güncelleme yüklemesine izin ver, sonra yeniden Güncelle'ye dokun.
+Güncelleme başarısız

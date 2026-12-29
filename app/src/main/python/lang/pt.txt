@@ -1,0 +1,131 @@
+Português
+Entre com a mesma conta do app YI Home.
+Senha
+Região da conta
+Detectar automaticamente
+Europa
+Estados Unidos
+Ásia
+Entrar
+Entrando
+A senha é enviada apenas aos servidores da YI. No telefone fica uma versão criptografada para entrar de novo quando a sessão expirar.
+Alertas
+Ao vivo
+Câmeras
+Configurações
+Buscar novos alertas
+O Android pode interromper o salvamento com a tela desligada.
+Permitir em segundo plano
+As notificações estão desativadas nas configurações do Android.
+Ativar
+Ver os novos (%s)
+Marcar como vistos
+Mostrar anteriores
+Todos
+Tudo
+Favoritos
+Hoje
+Ontem
+Desconectada
+Conectada
+Nenhum alerta
+%s às %s
+Nunca atualizado
+Atualizado agora
+Atualizado há %s min
+Última atualização: %s
+Atualizando
+Baixando os alertas
+Na primeira vez pode levar alguns minutos.
+Nenhum alerta aqui
+Toque de novo na câmera ou escolha Tudo para remover os filtros.
+Quando uma câmera detectar algo, você verá nesta página.
+Nenhuma câmera nesta conta.
+Ver ao vivo
+Notificações desta câmera
+Alertas salvos: %s
+Notificações
+Um alerta com foto a cada novo evento
+Testar a notificação
+Testar
+Chega com a última foto salva
+Desativadas nas configurações do Android
+Verificar a cada
+Com o telefone parado, o Android pode estender para cerca de 10 minutos
+%s min
+Vídeos só no Wi-Fi
+As fotos chegam sempre
+Salvar vídeos na Galeria
+Em Arquivos, estão em Movies/Remote Cam
+Exclusão automática
+Remove alertas antigos, também da Galeria. Os favoritos ficam sempre
+Nunca
+Após %s dias
+Espaço usado
+Idioma
+Automático
+Conta
+Sair
+versão %s
+Fechar
+Anterior
+Próximo
+Favorito
+Tela cheia
+Compartilhar
+Salvar na Galeria
+Excluir
+Baixar o vídeo
+Tentar de novo
+Este vídeo abre no reprodutor em tela cheia.
+O vídeo ainda não está no telefone.
+A YI não forneceu um vídeo para este alerta.
+Foto indisponível
+Excluir a foto e o vídeo deste alerta do telefone, também da Galeria?
+Sair da conta? Os alertas salvos ficam no telefone.
+Confirmar
+Cancelar
+Movimento
+Pessoa
+Rosto
+Choro
+Som anormal
+Veículo
+Animal
+Campainha
+Queda
+Pacote
+Alerta
+Foto %s de %s
+Vídeo %s de %s
+Notificação de teste
+Os alertas das câmeras chegarão assim.
+Rede inacessível
+O servidor da YI retornou um erro (%s)
+A YI recusou o acesso (código %s). Verifique e-mail, senha e região.
+Conectando à câmera
+Conectada, aguardando o vídeo
+A câmera não responde. Verifique se está ligada e conectada ao Wi-Fi.
+A câmera não está conectada à Internet.
+Pessoas demais estão vendo esta câmera.
+Conexão interrompida (código %s).
+Conectada, mas o vídeo não chega.
+A câmera recusou a senha.
+A câmera encerrou a transmissão: talvez outra pessoa esteja assistindo.
+Esta câmera tem um PIN: remova-o no app YI para vê-la aqui.
+Para ver ao vivo, instale também o app oficial YI Home no telefone e volte aqui.
+O telefone não consegue abrir este vídeo
+Arquivo ainda não baixado
+Salvo na Galeria, álbum Remote Cam
+Falha ao salvar
+Salvando os alertas das câmeras
+Som
+Primeiro crie a conta e registre as câmeras com o app oficial YI Home.
+Nova versão %s
+Atualizar
+Mais tarde
+Buscar atualizações
+O app está atualizado
+Baixando a atualização
+Permita que o Remote Cam instale atualizações e toque de novo em Atualizar.
+Falha na atualização

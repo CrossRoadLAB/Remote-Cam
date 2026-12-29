@@ -1,0 +1,131 @@
+Français
+Connectez-vous avec le même compte que l'app YI Home.
+Mot de passe
+Région du compte
+Détection automatique
+Europe
+États-Unis
+Asie
+Se connecter
+Connexion en cours
+Le mot de passe n'est envoyé qu'aux serveurs YI. Une version chiffrée reste sur le téléphone pour se reconnecter à l'expiration de la session.
+Alertes
+En direct
+Caméras
+Réglages
+Chercher de nouvelles alertes
+Android peut arrêter l'enregistrement écran éteint.
+Autoriser en arrière-plan
+Les notifications sont désactivées dans les réglages Android.
+Activer
+Voir les nouvelles (%s)
+Marquer comme vues
+Afficher les précédentes
+Tous
+Tout
+Favoris
+Aujourd'hui
+Hier
+Hors ligne
+En ligne
+Aucune alerte
+%s à %s
+Jamais actualisé
+Actualisé à l'instant
+Actualisé il y a %s min
+Dernière actualisation : %s
+Actualisation
+Téléchargement des alertes
+La première fois peut prendre quelques minutes.
+Aucune alerte ici
+Touchez à nouveau la caméra ou choisissez Tout pour retirer les filtres.
+Quand une caméra détecte quelque chose, vous le trouvez sur cette page.
+Aucune caméra sur ce compte.
+Voir en direct
+Notifications de cette caméra
+Alertes enregistrées : %s
+Notifications
+Une alerte avec photo à chaque nouvel événement
+Tester la notification
+Tester
+Arrive avec la dernière photo enregistrée
+Désactivées dans les réglages Android
+Vérifier toutes les
+Téléphone au repos, Android peut allonger ce délai à environ 10 minutes
+%s min
+Vidéos en Wi-Fi uniquement
+Les photos arrivent toujours
+Enregistrer les vidéos dans la Galerie
+Dans Fichiers, elles sont dans Movies/Remote Cam
+Suppression automatique
+Retire les anciennes alertes, aussi de la Galerie. Les favoris sont toujours conservés
+Jamais
+Après %s jours
+Espace utilisé
+Langue
+Automatique
+Compte
+Se déconnecter
+version %s
+Fermer
+Précédente
+Suivante
+Favori
+Plein écran
+Partager
+Enregistrer dans la Galerie
+Supprimer
+Télécharger la vidéo
+Réessayer
+Cette vidéo s'ouvre dans le lecteur plein écran.
+La vidéo n'est pas encore sur le téléphone.
+YI n'a pas fourni de vidéo pour cette alerte.
+Photo indisponible
+Supprimer la photo et la vidéo de cette alerte du téléphone, Galerie comprise ?
+Se déconnecter ? Les alertes enregistrées restent sur le téléphone.
+Confirmer
+Annuler
+Mouvement
+Personne
+Visage
+Pleurs
+Son anormal
+Véhicule
+Animal
+Sonnette
+Chute
+Colis
+Alerte
+Photo %s sur %s
+Vidéo %s sur %s
+Notification de test
+Les alertes des caméras arriveront ainsi.
+Réseau inaccessible
+Le serveur YI a renvoyé une erreur (%s)
+YI a refusé la connexion (code %s). Vérifiez l'e-mail, le mot de passe et la région.
+Connexion à la caméra
+Connectée, en attente de la vidéo
+La caméra ne répond pas. Vérifiez qu'elle est allumée et connectée au Wi-Fi.
+La caméra n'est pas connectée à Internet.
+Trop de personnes regardent cette caméra.
+Connexion interrompue (code %s).
+Connectée, mais la vidéo n'arrive pas.
+La caméra a refusé le mot de passe.
+La caméra a fermé le direct : quelqu'un d'autre la regarde peut-être.
+Cette caméra a un code PIN : retirez-le dans l'app YI pour la voir ici.
+Pour le direct, installez aussi l'app officielle YI Home sur le téléphone, puis revenez ici.
+Le téléphone ne peut pas ouvrir cette vidéo
+Fichier pas encore téléchargé
+Enregistré dans la Galerie, album Remote Cam
+Échec de l'enregistrement
+Enregistrement des alertes des caméras
+Son
+Créez d'abord le compte et enregistrez les caméras avec l'app officielle YI Home.
+Nouvelle version %s
+Mettre à jour
+Plus tard
+Rechercher des mises à jour
+L'app est à jour
+Téléchargement de la mise à jour
+Autorisez Remote Cam à installer des mises à jour, puis touchez à nouveau Mettre à jour.
+Échec de la mise à jour

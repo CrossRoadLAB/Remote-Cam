@@ -1,0 +1,131 @@
+Polski
+Zaloguj się na to samo konto co w aplikacji YI Home.
+Hasło
+Region konta
+Znajdź automatycznie
+Europa
+Stany Zjednoczone
+Azja
+Zaloguj się
+Logowanie
+Hasło trafia tylko na serwery YI. W telefonie zostaje zaszyfrowana wersja, aby zalogować się ponownie po wygaśnięciu sesji.
+Alerty
+Na żywo
+Kamery
+Ustawienia
+Szukaj nowych alertów
+Android może zatrzymać zapis przy wyłączonym ekranie.
+Zezwól na działanie w tle
+Powiadomienia są wyłączone w ustawieniach Androida.
+Włącz
+Zobacz nowe (%s)
+Oznacz jako obejrzane
+Pokaż wcześniejsze
+Wszystkie
+Wszystko
+Ulubione
+Dzisiaj
+Wczoraj
+Offline
+Online
+Brak alertów
+%s o %s
+Nigdy nie zaktualizowano
+Zaktualizowano teraz
+Zaktualizowano %s min temu
+Ostatnia aktualizacja: %s
+Aktualizuję
+Pobieranie alertów
+Za pierwszym razem może to potrwać kilka minut.
+Brak alertów
+Dotknij ponownie kamery lub wybierz Wszystko, aby usunąć filtry.
+Gdy kamera coś wykryje, znajdziesz to na tej stronie.
+Brak kamer na tym koncie.
+Oglądaj na żywo
+Powiadomienia z tej kamery
+Zapisane alerty: %s
+Powiadomienia
+Alert ze zdjęciem przy każdym nowym zdarzeniu
+Przetestuj powiadomienie
+Testuj
+Przychodzi z ostatnim zapisanym zdjęciem
+Wyłączone w ustawieniach Androida
+Sprawdzaj co
+W spoczynku Android może wydłużyć ten czas do około 10 minut
+%s min
+Filmy tylko przez Wi-Fi
+Zdjęcia są pobierane zawsze
+Zapisuj filmy w Galerii
+W Plikach znajdziesz je w Movies/Remote Cam
+Automatyczne usuwanie
+Usuwa stare alerty, także z Galerii. Ulubione zostają zawsze
+Nigdy
+Po %s dniach
+Zajęte miejsce
+Język
+Automatyczny
+Konto
+Wyloguj się
+wersja %s
+Zamknij
+Poprzedni
+Następny
+Ulubiony
+Pełny ekran
+Udostępnij
+Zapisz w Galerii
+Usuń
+Pobierz film
+Spróbuj ponownie
+Ten film otwiera się w odtwarzaczu pełnoekranowym.
+Filmu nie ma jeszcze w telefonie.
+YI nie udostępniło filmu dla tego alertu.
+Zdjęcie niedostępne
+Usunąć zdjęcie i film tego alertu z telefonu, także z Galerii?
+Wylogować się? Zapisane alerty zostaną w telefonie.
+Potwierdź
+Anuluj
+Ruch
+Osoba
+Twarz
+Płacz
+Nietypowy dźwięk
+Pojazd
+Zwierzę
+Dzwonek
+Upadek
+Paczka
+Alert
+Zdjęcie %s z %s
+Film %s z %s
+Powiadomienie testowe
+Tak będą wyglądać alerty z kamer.
+Sieć niedostępna
+Serwer YI zwrócił błąd (%s)
+YI odrzuciło logowanie (kod %s). Sprawdź e-mail, hasło i region.
+Łączenie z kamerą
+Połączono, czekam na obraz
+Kamera nie odpowiada. Sprawdź, czy jest włączona i połączona z Wi-Fi.
+Kamera nie jest połączona z internetem.
+Zbyt wiele osób ogląda tę kamerę.
+Połączenie przerwane (kod %s).
+Połączono, ale obraz nie dociera.
+Kamera odrzuciła hasło.
+Kamera zakończyła podgląd: może ogląda ją ktoś inny.
+Ta kamera ma PIN: usuń go w aplikacji YI, aby oglądać ją tutaj.
+Aby oglądać na żywo, zainstaluj też oficjalną aplikację YI Home na telefonie i wróć tutaj.
+Telefon nie może otworzyć tego filmu
+Plik nie został jeszcze pobrany
+Zapisano w Galerii, album Remote Cam
+Zapis nie powiódł się
+Zapisuję alerty z kamer
+Dźwięk
+Najpierw utwórz konto i zarejestruj kamery w oficjalnej aplikacji YI Home.
+Nowa wersja %s
+Aktualizuj
+Później
+Szukaj aktualizacji
+Aplikacja jest aktualna
+Pobieranie aktualizacji
+Zezwól Remote Cam na instalowanie aktualizacji, a potem znów dotknij Aktualizuj.
+Aktualizacja nie powiodła się

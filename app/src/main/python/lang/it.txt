@@ -1,0 +1,131 @@
+Italiano
+Entra con lo stesso account dell'app YI Home.
+Password
+Regione dell'account
+Trova da sola
+Europa
+Stati Uniti
+Asia
+Entra
+Accesso in corso
+La password va solo ai server YI. Sul telefono resta una versione cifrata, per rientrare da sola quando la sessione scade.
+Avvisi
+In diretta
+Telecamere
+Impostazioni
+Cerca nuovi avvisi
+Android può fermare il salvataggio a schermo spento.
+Consenti in background
+Le notifiche sono spente nelle impostazioni di Android.
+Attivale
+Guarda i nuovi (%s)
+Segna visti
+Mostra i precedenti
+Tutti
+Tutto
+Preferiti
+Oggi
+Ieri
+Non collegata
+Collegata
+Nessun avviso
+%s alle %s
+Mai aggiornato
+Aggiornato adesso
+Aggiornato %s min fa
+Ultimo aggiornamento: %s
+Aggiorno
+Sto scaricando gli avvisi
+La prima volta può servire qualche minuto.
+Nessun avviso qui
+Tocca di nuovo la telecamera o scegli Tutto per togliere i filtri.
+Quando una telecamera rileva qualcosa lo trovi in questa pagina.
+Nessuna telecamera in questo account.
+Guarda in diretta
+Notifiche di questa telecamera
+Avvisi salvati: %s
+Notifiche
+Un avviso con la foto a ogni nuovo evento
+Prova la notifica
+Prova
+Arriva con l'ultima foto salvata
+Spente nelle impostazioni di Android
+Controlla ogni
+A telefono fermo Android può allungare i tempi a circa 10 minuti
+%s min
+Video solo in Wi-Fi
+Le foto arrivano comunque
+Salva i video in Galleria
+In File li trovi in Movies/Remote Cam
+Cancellazione automatica
+Toglie gli avvisi vecchi, anche dalla Galleria. I preferiti restano sempre
+Mai
+Dopo %s giorni
+Spazio occupato
+Lingua
+Automatica
+Account
+Esci
+versione %s
+Chiudi
+Precedente
+Successivo
+Preferito
+Schermo intero
+Condividi
+Salva in Galleria
+Elimina
+Scarica il video
+Riprova
+Questo video si apre con il lettore a schermo intero.
+Il video non è ancora sul telefono.
+Per questo avviso YI non ha fornito un video.
+Foto non disponibile
+Eliminare foto e video di questo avviso dal telefono, anche dalla Galleria?
+Uscire dall'account? Gli avvisi già salvati restano sul telefono.
+Conferma
+Annulla
+Movimento
+Persona
+Volto
+Pianto
+Suono anomalo
+Veicolo
+Animale
+Campanello
+Caduta
+Pacco
+Avviso
+Foto %s di %s
+Video %s di %s
+Notifica di prova
+Gli avvisi delle telecamere arriveranno così.
+Rete non raggiungibile
+Il server YI ha risposto con un errore (%s)
+YI ha rifiutato l'accesso (codice %s). Controlla email, password e regione.
+Mi collego alla telecamera
+Collegata, aspetto il video
+La telecamera non risponde. Controlla che sia accesa e collegata al Wi-Fi.
+La telecamera non è collegata a Internet.
+Troppe persone stanno guardando questa telecamera.
+Collegamento interrotto (codice %s).
+Collegata, ma il video non arriva.
+La telecamera ha rifiutato la password.
+La telecamera ha chiuso la diretta: forse la sta guardando qualcun altro.
+Questa telecamera ha un PIN: toglilo dall'app YI per guardarla qui.
+Per la diretta installa sul telefono anche l'app ufficiale YI Home, poi torna qui.
+Il telefono non riesce ad aprire questo video
+File non ancora scaricato
+Salvato in Galleria, album Remote Cam
+Salvataggio non riuscito
+Salvo gli avvisi delle telecamere
+Audio
+Prima crea l'account e registra le telecamere con l'app ufficiale YI Home.
+Nuova versione %s
+Aggiorna
+Più tardi
+Cerca aggiornamenti
+L'app è aggiornata
+Scarico l'aggiornamento
+Consenti a Remote Cam di installare aggiornamenti, poi premi di nuovo Aggiorna.
+Aggiornamento non riuscito

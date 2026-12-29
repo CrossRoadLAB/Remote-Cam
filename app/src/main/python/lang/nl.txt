@@ -1,0 +1,131 @@
+Nederlands
+Log in met hetzelfde account als de YI Home-app.
+Wachtwoord
+Regio van het account
+Automatisch zoeken
+Europa
+Verenigde Staten
+Azië
+Inloggen
+Bezig met inloggen
+Het wachtwoord gaat alleen naar de servers van YI. Op de telefoon blijft een versleutelde versie om opnieuw in te loggen als de sessie verloopt.
+Meldingen
+Live
+Camera's
+Instellingen
+Zoek nieuwe meldingen
+Android kan het opslaan stoppen als het scherm uit is.
+Toestaan op de achtergrond
+Meldingen staan uit in de Android-instellingen.
+Inschakelen
+Bekijk nieuwe (%s)
+Markeer als gezien
+Toon eerdere
+Alle
+Alles
+Favorieten
+Vandaag
+Gisteren
+Offline
+Online
+Geen meldingen
+%s om %s
+Nooit bijgewerkt
+Zojuist bijgewerkt
+%s min geleden bijgewerkt
+Laatst bijgewerkt: %s
+Bijwerken
+Meldingen worden gedownload
+De eerste keer kan enkele minuten duren.
+Geen meldingen hier
+Tik nogmaals op de camera of kies Alles om de filters te wissen.
+Als een camera iets detecteert, vind je het op deze pagina.
+Geen camera's in dit account.
+Live bekijken
+Meldingen van deze camera
+Opgeslagen meldingen: %s
+Meldingen
+Een melding met foto bij elke nieuwe gebeurtenis
+Test de melding
+Testen
+Komt met de laatst opgeslagen foto
+Uitgeschakeld in de Android-instellingen
+Controleer elke
+In rust kan Android dit verlengen tot ongeveer 10 minuten
+%s min
+Video's alleen via wifi
+Foto's komen altijd binnen
+Video's opslaan in Galerij
+In Bestanden staan ze in Movies/Remote Cam
+Automatisch verwijderen
+Verwijdert oude meldingen, ook uit de Galerij. Favorieten blijven altijd
+Nooit
+Na %s dagen
+Gebruikte ruimte
+Taal
+Automatisch
+Account
+Uitloggen
+versie %s
+Sluiten
+Vorige
+Volgende
+Favoriet
+Volledig scherm
+Delen
+Opslaan in Galerij
+Verwijderen
+Video downloaden
+Opnieuw
+Deze video opent in de speler op volledig scherm.
+De video staat nog niet op de telefoon.
+YI heeft geen video geleverd voor deze melding.
+Foto niet beschikbaar
+Foto en video van deze melding van de telefoon verwijderen, ook uit de Galerij?
+Uitloggen? Opgeslagen meldingen blijven op de telefoon.
+Bevestigen
+Annuleren
+Beweging
+Persoon
+Gezicht
+Gehuil
+Ongewoon geluid
+Voertuig
+Dier
+Deurbel
+Val
+Pakket
+Melding
+Foto %s van %s
+Video %s van %s
+Testmelding
+Zo komen de camerameldingen binnen.
+Netwerk niet bereikbaar
+De YI-server gaf een fout (%s)
+YI heeft het inloggen geweigerd (code %s). Controleer e-mail, wachtwoord en regio.
+Verbinden met de camera
+Verbonden, wachten op video
+De camera reageert niet. Controleer of hij aan staat en met wifi verbonden is.
+De camera is niet verbonden met internet.
+Te veel mensen bekijken deze camera.
+Verbinding verbroken (code %s).
+Verbonden, maar er komt geen video.
+De camera heeft het wachtwoord geweigerd.
+De camera heeft de livebeelden gestopt: misschien kijkt iemand anders.
+Deze camera heeft een pincode: verwijder die in de YI-app om hier te kijken.
+Installeer voor livebeelden ook de officiële YI Home-app op de telefoon en kom dan terug.
+De telefoon kan deze video niet openen
+Bestand nog niet gedownload
+Opgeslagen in Galerij, album Remote Cam
+Opslaan mislukt
+Camerameldingen worden opgeslagen
+Geluid
+Maak eerst het account aan en registreer de camera's met de officiële YI Home-app.
+Nieuwe versie %s
+Bijwerken nu
+Later
+Zoek naar updates
+De app is up-to-date
+Update wordt gedownload
+Sta Remote Cam toe updates te installeren en tik daarna opnieuw op Bijwerken nu.
+Update mislukt

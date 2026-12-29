@@ -1,0 +1,131 @@
+Español
+Entra con la misma cuenta de la app YI Home.
+Contraseña
+Región de la cuenta
+Detectar automáticamente
+Europa
+Estados Unidos
+Asia
+Entrar
+Entrando
+La contraseña solo se envía a los servidores de YI. En el teléfono queda una versión cifrada para volver a entrar cuando caduque la sesión.
+Avisos
+En directo
+Cámaras
+Ajustes
+Buscar avisos nuevos
+Android puede detener el guardado con la pantalla apagada.
+Permitir en segundo plano
+Las notificaciones están desactivadas en los ajustes de Android.
+Activar
+Ver los nuevos (%s)
+Marcar como vistos
+Mostrar anteriores
+Todos
+Todo
+Favoritos
+Hoy
+Ayer
+Sin conexión
+Conectada
+Sin avisos
+%s a las %s
+Nunca actualizado
+Actualizado ahora
+Actualizado hace %s min
+Última actualización: %s
+Actualizando
+Descargando avisos
+La primera vez puede tardar unos minutos.
+No hay avisos aquí
+Toca otra vez la cámara o elige Todo para quitar los filtros.
+Cuando una cámara detecte algo, lo encontrarás en esta página.
+No hay cámaras en esta cuenta.
+Ver en directo
+Notificaciones de esta cámara
+Avisos guardados: %s
+Notificaciones
+Un aviso con foto por cada evento nuevo
+Probar notificación
+Probar
+Llega con la última foto guardada
+Desactivadas en los ajustes de Android
+Comprobar cada
+Con el teléfono en reposo, Android puede alargarlo a unos 10 minutos
+%s min
+Vídeos solo con Wi-Fi
+Las fotos se descargan siempre
+Guardar vídeos en la Galería
+En Archivos están en Movies/Remote Cam
+Borrado automático
+Quita los avisos antiguos, también de la Galería. Los favoritos se conservan siempre
+Nunca
+Después de %s días
+Espacio usado
+Idioma
+Automático
+Cuenta
+Salir
+versión %s
+Cerrar
+Anterior
+Siguiente
+Favorito
+Pantalla completa
+Compartir
+Guardar en la Galería
+Eliminar
+Descargar vídeo
+Reintentar
+Este vídeo se abre en el reproductor a pantalla completa.
+El vídeo aún no está en el teléfono.
+YI no ha facilitado un vídeo para este aviso.
+Foto no disponible
+¿Eliminar la foto y el vídeo de este aviso del teléfono, también de la Galería?
+¿Salir de la cuenta? Los avisos guardados se quedan en el teléfono.
+Confirmar
+Cancelar
+Movimiento
+Persona
+Cara
+Llanto
+Sonido anómalo
+Vehículo
+Animal
+Timbre
+Caída
+Paquete
+Aviso
+Foto %s de %s
+Vídeo %s de %s
+Notificación de prueba
+Los avisos de las cámaras llegarán así.
+Red no disponible
+El servidor de YI devolvió un error (%s)
+YI ha rechazado el acceso (código %s). Revisa el correo, la contraseña y la región.
+Conectando con la cámara
+Conectada, esperando el vídeo
+La cámara no responde. Comprueba que esté encendida y conectada al Wi-Fi.
+La cámara no está conectada a Internet.
+Demasiadas personas están viendo esta cámara.
+Conexión interrumpida (código %s).
+Conectada, pero no llega el vídeo.
+La cámara ha rechazado la contraseña.
+La cámara ha cerrado el directo: quizá la esté viendo otra persona.
+Esta cámara tiene un PIN: quítalo en la app YI para verla aquí.
+Para el directo instala también la app oficial YI Home en el teléfono y vuelve aquí.
+El teléfono no puede abrir este vídeo
+Archivo aún no descargado
+Guardado en la Galería, álbum Remote Cam
+No se pudo guardar
+Guardando los avisos de las cámaras
+Sonido
+Primero crea la cuenta y registra las cámaras con la app oficial YI Home.
+Nueva versión %s
+Actualizar
+Más tarde
+Buscar actualizaciones
+La app está actualizada
+Descargando la actualización
+Permite que Remote Cam instale actualizaciones y pulsa otra vez Actualizar.
+No se pudo actualizar

@@ -1,0 +1,77 @@
+# A ogni modifica: prove. Se in app/build.gradle.kts c'e' una versione mai pubblicata,
+# compila l'APK firmato e lo mette tra le Release, da cui l'app si aggiorna da sola.
+name: APK
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apk-${{ github.ref }}
+
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography pytest
+      - run: python -m pytest -q tests
+
+  pubblica:
+    needs: prove
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Versione
+        id: v
+        run: |
+          version=$(sed -n 's/^val appVersion = "\(.*\)"$/\1/p' app/build.gradle.kts)
+          test -n "$version"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if gh release view "v$version" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            echo "La versione $version e' gia' pubblicata: niente da fare."
+          else
+            echo "new=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-java@v6
+        if: steps.v.outputs.new
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Compila e firma
+        if: steps.v.outputs.new
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "::error::Mancano i segreti KEYSTORE_BASE64 e KEYSTORE_PASSWORD"; exit 1
+          fi
+          export KEYSTORE_FILE="$RUNNER_TEMP/firma.jks"
+          echo "$KEYSTORE_BASE64" | base64 -d > "$KEYSTORE_FILE"
+          bash ./gradlew assembleRelease --console=plain
+          rm "$KEYSTORE_FILE"
+          mv app/build/outputs/apk/release/app-release.apk "RemoteCam-${{ steps.v.outputs.version }}.apk"
+
+      - name: Pubblica la release
+        if: steps.v.outputs.new
+        run: |
+          gh release create "v${{ steps.v.outputs.version }}" "RemoteCam-${{ steps.v.outputs.version }}.apk" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Remote Cam ${{ steps.v.outputs.version }}" --notes-file NOVITA.md

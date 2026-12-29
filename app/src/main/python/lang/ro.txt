@@ -1,0 +1,131 @@
+Română
+Intră cu același cont ca în aplicația YI Home.
+Parolă
+Regiunea contului
+Găsește automat
+Europa
+Statele Unite
+Asia
+Intră
+Se conectează
+Parola ajunge doar la serverele YI. Pe telefon rămâne o versiune criptată, pentru reconectare când expiră sesiunea.
+Alerte
+În direct
+Camere
+Setări
+Caută alerte noi
+Android poate opri salvarea cu ecranul stins.
+Permite în fundal
+Notificările sunt oprite în setările Android.
+Activează
+Vezi cele noi (%s)
+Marchează ca văzute
+Arată anterioarele
+Toate
+Tot
+Favorite
+Azi
+Ieri
+Neconectată
+Conectată
+Nicio alertă
+%s la %s
+Niciodată actualizat
+Actualizat acum
+Actualizat acum %s min
+Ultima actualizare: %s
+Actualizez
+Se descarcă alertele
+Prima dată poate dura câteva minute.
+Nicio alertă aici
+Atinge din nou camera sau alege Tot pentru a scoate filtrele.
+Când o cameră detectează ceva, găsești aici.
+Nicio cameră în acest cont.
+Vezi în direct
+Notificările acestei camere
+Alerte salvate: %s
+Notificări
+O alertă cu fotografie la fiecare eveniment nou
+Testează notificarea
+Testează
+Vine cu ultima fotografie salvată
+Oprite în setările Android
+Verifică la fiecare
+Cu telefonul în repaus, Android poate prelungi la circa 10 minute
+%s min
+Videoclipuri doar pe Wi-Fi
+Fotografiile vin oricum
+Salvează videoclipurile în Galerie
+În Fișiere sunt în Movies/Remote Cam
+Ștergere automată
+Șterge alertele vechi, și din Galerie. Favoritele rămân mereu
+Niciodată
+După %s zile
+Spațiu ocupat
+Limbă
+Automată
+Cont
+Ieși
+versiunea %s
+Închide
+Anterioara
+Următoarea
+Favorit
+Ecran complet
+Distribuie
+Salvează în Galerie
+Șterge
+Descarcă videoclipul
+Încearcă din nou
+Acest videoclip se deschide în playerul pe ecran complet.
+Videoclipul nu este încă pe telefon.
+YI nu a oferit un videoclip pentru această alertă.
+Fotografie indisponibilă
+Ștergi fotografia și videoclipul acestei alerte de pe telefon, și din Galerie?
+Ieși din cont? Alertele salvate rămân pe telefon.
+Confirmă
+Anulează
+Mișcare
+Persoană
+Față
+Plâns
+Sunet neobișnuit
+Vehicul
+Animal
+Sonerie
+Cădere
+Pachet
+Alertă
+Foto %s din %s
+Video %s din %s
+Notificare de test
+Așa vor veni alertele camerelor.
+Rețea inaccesibilă
+Serverul YI a răspuns cu o eroare (%s)
+YI a refuzat accesul (cod %s). Verifică emailul, parola și regiunea.
+Mă conectez la cameră
+Conectată, aștept imaginea
+Camera nu răspunde. Verifică dacă este pornită și conectată la Wi-Fi.
+Camera nu este conectată la internet.
+Prea multe persoane privesc această cameră.
+Conexiune întreruptă (cod %s).
+Conectată, dar imaginea nu ajunge.
+Camera a respins parola.
+Camera a închis transmisia: poate o privește altcineva.
+Această cameră are un PIN: scoate-l din aplicația YI pentru a o vedea aici.
+Pentru transmisia în direct instalează și aplicația oficială YI Home pe telefon, apoi revino aici.
+Telefonul nu poate deschide acest videoclip
+Fișierul nu este descărcat încă
+Salvat în Galerie, albumul Remote Cam
+Salvarea nu a reușit
+Salvez alertele camerelor
+Sunet
+Mai întâi creează contul și înregistrează camerele cu aplicația oficială YI Home.
+Versiune nouă %s
+Actualizează
+Mai târziu
+Caută actualizări
+Aplicația este la zi
+Se descarcă actualizarea
+Permite aplicației Remote Cam să instaleze actualizări, apoi apasă din nou Actualizează.
+Actualizarea nu a reușit

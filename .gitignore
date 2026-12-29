@@ -1,0 +1,21 @@
+.gradle/
+build/
+.idea/
+__pycache__/
+.pytest_cache/
+local.properties
+
+# Strumenti e file personali del PC
+*.bat
+locale/
+*.log
+telefono.txt
+log_telefono.txt
+
+# Mai pubblicare: chiavi di firma, APK, librerie di altri
+*.jks
+*.keystore
+firma.properties
+*.apk
+*.so
+jniLibs/

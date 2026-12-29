@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Remote Cam</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f4f1;--card:#fff;--ink:#17211e;--dim:#5b6864;--line:#d9dfda;
+ --acc:#0f5c4e;--on:#fff;--warn:#a34a12;--sel:#dbe8e2;--ph:#e2e7e3}
+@media(prefers-color-scheme:dark){:root{--bg:#121816;--card:#1c2421;--ink:#e8ede9;--dim:#9aa8a2;--line:#2d3833;
+ --acc:#7fcbb6;--on:#0d2620;--warn:#f0a26b;--sel:#24403a;--ph:#26302c}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:16px/1.4 Roboto,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{border:0;background:none;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+main{padding:0 16px 96px;max-width:720px;margin:auto}
+h1{font-size:24px;line-height:1.2;margin:0;font-weight:600}
+h2{font-size:15px;margin:28px 0 8px;font-weight:600}
+p{margin:6px 0}.dim{color:var(--dim);font-size:14px}
+header{display:flex;align-items:center;gap:12px;padding:16px 0 10px}
+header>div{flex:1;min-width:0}
+.btn{min-height:48px;padding:0 20px;border-radius:12px;background:var(--acc);color:var(--on);font-weight:600}
+.btn.soft{background:var(--sel);color:var(--ink)}.btn:disabled{opacity:.55}
+.row{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:4px 16px}
+.row::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.day{flex:none;min-width:60px;padding:7px 10px;border-radius:12px;text-align:center;line-height:1.25}
+.day b{display:block;font-size:18px}.day span{font-size:12px;color:var(--dim)}
+.day[aria-pressed=true]{background:var(--sel)}
+.hour{font-size:14px;color:var(--dim);margin:18px 0 6px;font-variant-numeric:tabular-nums}
+.ev{display:flex;gap:14px;width:100%;text-align:left;padding:8px;margin:0 -8px;width:calc(100% + 16px);border-radius:14px;align-items:center}
+.ev:active{background:var(--sel)}
+.th{position:relative;flex:none;width:128px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--ph)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th i{position:absolute;right:6px;bottom:6px;width:22px;height:22px;border-radius:11px;background:#000a}
+.th i::after{content:"";position:absolute;left:8.5px;top:6px;border:5px solid transparent;border-left:7px solid #fff;border-right:0}
+.ev .t{flex:1;min-width:0}.ev strong{display:block;font-weight:500}.ev.new strong{font-weight:700}
+.ev.new strong::after{content:"";display:inline-block;width:8px;height:8px;border-radius:4px;background:var(--acc);margin-left:8px;vertical-align:2px}
+.ev time{font-variant-numeric:tabular-nums}
+nav{z-index:3;position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;min-height:60px;color:var(--dim);font-size:13px}
+nav svg{display:block;margin:0 auto 2px;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav [aria-current]{color:var(--acc);font-weight:600}
+.box{background:var(--card);border-radius:14px;padding:4px 16px}
+.item{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 0;border-top:1px solid var(--line)}
+.item:first-child{border:0}.item>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.item select{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 8px}
+input[type=checkbox]{appearance:none;flex:none;width:50px;height:30px;border-radius:15px;background:var(--dim);position:relative;margin:0;transition:background .15s}
+input[type=checkbox]::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:12px;background:#fff;transition:transform .15s}
+input[type=checkbox]:checked{background:var(--acc)}input[type=checkbox]:checked::after{transform:translateX(20px)}
+.note{border-radius:12px;padding:12px 14px;margin:8px 0;background:var(--sel);font-size:15px;overflow-wrap:anywhere}
+.note.err{color:var(--warn);background:var(--card);border:1px solid currentColor}
+.empty{padding:56px 12px;text-align:center}
+#login label{display:block;margin:16px 0 6px;font-size:14px;font-weight:500}
+#login input,#login select{width:100%;min-height:52px;border-radius:12px;border:1px solid var(--dim);background:var(--card);padding:0 14px}
+#login .btn{width:100%;margin-top:22px}
+#sheet{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:5}
+#sheet .in{max-width:720px;margin:auto}
+#sheet .bar{display:flex;align-items:center;min-height:56px;padding:0 4px}
+.ic{width:48px;height:48px;display:grid;place-items:center;border-radius:24px}
+.ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic[aria-pressed=true] svg{fill:var(--acc);stroke:var(--acc)}.ic:disabled{opacity:.3}
+#stage{background:#000;aspect-ratio:16/9;display:grid;place-items:center;color:#ddd}
+#stage video,#stage img{width:100%;height:100%;object-fit:contain;display:block}
+#info{padding:16px}.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+html{-webkit-font-smoothing:antialiased}h1,h2{text-wrap:balance}p,.dim{text-wrap:pretty}
+.btn,.chip,.day,.cam,.ic,.ev{transition:transform .12s ease-out,background-color .12s ease-out}
+.btn:active,.chip:active,.day:active,.cam:active,.ic:active{transform:scale(.96)}.ev:active{transform:scale(.985)}
+.th img,.cam img,.shot img{outline:1px solid #0000001a;outline-offset:-1px}
+@media(prefers-color-scheme:dark){.th img,.cam img,.shot img{outline-color:#ffffff1a}}
+#v-alerts header{position:sticky;top:0;z-index:2;background:var(--bg)}
+#sync svg{color:var(--acc)}#sync.on svg{animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+#cams{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:4px 0 14px}
+.cam{position:relative;text-align:left;border-radius:16px;overflow:hidden;background:#24302c;aspect-ratio:16/10;color:#fff;box-shadow:0 1px 2px #0003}
+.cam img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cam::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#000b)}
+.cam span{position:absolute;z-index:1}.cam .nm{left:12px;right:12px;bottom:9px;line-height:1.25}
+.cam .nm b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cam .nm small{font-size:13px;color:#e3e8e5}
+.cam .un{right:8px;top:8px;min-width:26px;height:26px;padding:0 8px;border-radius:13px;background:#f0a23b;color:#2a1a00;font-weight:700;font-size:14px;line-height:26px;text-align:center;font-variant-numeric:tabular-nums}
+.cam .off{left:8px;top:8px;border-radius:13px;background:#000a;font-size:13px;line-height:26px;padding:0 10px}
+.cam[aria-pressed=true]{outline:3px solid var(--acc);outline-offset:2px}
+#play{display:flex;align-items:center;gap:12px;width:100%;margin-bottom:14px}
+#play .btn{flex:1;display:flex;align-items:center;justify-content:center;gap:10px}#play .btn i{border:7px solid transparent;border-left:11px solid;border-right:0}
+.txt{min-height:48px;padding:0 6px;color:var(--acc);font-weight:600}
+footer{text-align:center;margin-top:32px;line-height:1.6}footer b{color:var(--ink);font-size:15px}
+.day{min-width:68px}.hour{position:sticky;top:84px;z-index:1;background:var(--bg);margin:14px 0 2px;padding:6px 0;color:var(--ink);font-weight:600;font-size:15px}
+.ev{padding:7px 8px}.th{width:144px;border-radius:11px}.ev time{font-size:15px}.ev strong{font-size:17px}
+.shot{position:relative;aspect-ratio:16/9;background:var(--ph);border-radius:16px 16px 0 0;overflow:hidden}.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.cc{background:var(--card);border-radius:16px;margin-bottom:16px}.cc .item{padding-left:16px;padding-right:16px;border:0}.cc .item+.item{border-top:1px solid var(--line)}
+nav button{position:relative}nav u{position:absolute;top:6px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#f0a23b;color:#2a1a00;font-size:11px;font-weight:700;line-height:18px;text-decoration:none;font-variant-numeric:tabular-nums}
+#stage{touch-action:pan-y}#pos{font-size:15px;color:var(--dim);font-variant-numeric:tabular-nums}
+#sheet:not([hidden]) .in{animation:up .18s ease-out}@keyframes up{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.lv{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#24302c;color:#fff;text-align:left;margin-bottom:14px;box-shadow:0 1px 2px #0003;transition:transform .12s ease-out}
+.lv:active{transform:scale(.985)}.lv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72)}
+.lv::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#000b)}
+.lv i{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px;border-radius:34px;background:#fffffff0;z-index:1}
+.lv i::after{content:"";position:absolute;left:27px;top:20px;border:14px solid transparent;border-left:20px solid #0f5c4e;border-right:0}
+.lv span{position:absolute;z-index:1;left:16px;right:16px;bottom:12px;line-height:1.3}.lv b{display:block;font-size:18px}.lv small{font-size:14px;color:#e3e8e5}
+.lv.off i{opacity:.45}nav button{font-size:12px}
+.cam .nm,.lv span{text-align:start}.ev{text-align:start}[dir=rtl] .ic svg{transform:scaleX(-1)}
+#load{height:4px;border-radius:2px;background:var(--line);margin:0 0 12px;overflow:hidden}#load i{display:block;height:100%;width:0;border-radius:2px;background:var(--acc);transition:width .6s ease-out}
+#upd{position:fixed;inset:0;z-index:9;background:#0009;display:flex;align-items:flex-end;justify-content:center}
+#upd .in{width:100%;max-width:560px;background:var(--card);border-radius:22px 22px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom));animation:up .2s ease-out}
+#unotes{white-space:pre-line;max-height:38vh;overflow:auto;margin:10px 0;color:var(--dim)}
+.prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:14px}.prog i{display:block;height:100%;width:0;background:var(--acc);border-radius:3px;transition:width .4s ease-out}
+</style>
+</head>
+<body>
+<main id="login" hidden>
+  <header><div><h1>Remote Cam</h1><p class="dim">Entra con lo stesso account dell'app YI Home.</p><p class="dim">Prima crea l'account e registra le telecamere con l'app ufficiale YI Home.</p></div></header>
+  <form id="lf">
+    <label for="ac">Email</label><input id="ac" type="email" autocomplete="username" required>
+    <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required>
+    <label for="rg">Regione dell'account</label>
+    <select id="rg"><option value="">Trova da sola</option><option value="EU">Europa</option><option value="USA">Stati Uniti</option><option value="SEA">Asia</option></select>
+    <div id="lerr" class="note err" role="alert" hidden></div>
+    <button class="btn">Entra</button>
+  </form>
+  <p class="dim" style="margin-top:18px">La password va solo ai server YI. Sul telefono resta una versione cifrata, per rientrare da sola quando la sessione scade.</p>
+</main>
+
+<main id="v-alerts" hidden>
+  <header><div><h1>Avvisi</h1><p class="dim" id="status"></p></div><button class="ic" id="sync" aria-label="Cerca nuovi avvisi"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-1.5 6M20 5v6h-6"/></svg></button></header>
+  <div id="load" role="progressbar" hidden><i></i></div>
+  <div id="err" class="note err" role="alert" hidden></div>
+  <div id="bat" class="note" hidden>Android può fermare il salvataggio a schermo spento. <button style="font-weight:600;text-decoration:underline;min-height:44px" onclick="Android.askBattery()">Consenti in background</button></div>
+  <div id="nof" class="note" hidden>Le notifiche sono spente nelle impostazioni di Android. <button style="font-weight:600;text-decoration:underline;min-height:44px" onclick="Android.openNotifications()">Attivale</button></div>
+  <div id="cams"></div>
+  <div id="play" hidden><button class="btn"><i></i><span></span></button><button class="txt" id="seenall">Segna visti</button></div>
+  <div class="row" id="days"></div><div class="row" id="kinds"></div>
+  <div id="list"></div>
+  <button class="btn soft" id="more" style="width:100%;margin-top:16px" hidden>Mostra i precedenti</button>
+</main>
+
+<main id="v-live" hidden><header><h1>In diretta</h1></header><div id="nolive" class="note" hidden>Per la diretta installa sul telefono anche l'app ufficiale YI Home, poi torna qui.</div><div id="livelist"></div></main>
+
+<main id="v-cams" hidden><header><h1>Telecamere</h1></header><div id="camlist"></div></main>
+
+<main id="v-set" hidden>
+  <header><h1>Impostazioni</h1></header>
+  <div class="box">
+    <label class="item"><div>Notifiche<div class="dim">Un avviso con la foto a ogni nuovo evento</div></div><input type="checkbox" id="s-notify"></label>
+    <div class="item"><div>Prova la notifica<div class="dim" id="nst"></div></div><button class="btn soft" id="test">Prova</button></div>
+    <label class="item"><div>Controlla ogni<div class="dim">A telefono fermo Android può allungare i tempi a circa 10 minuti</div></div>
+      <select id="s-interval"><option value="1" data-t="%s min" data-n="1"></option><option value="5" data-t="%s min" data-n="5"></option><option value="15" data-t="%s min" data-n="15"></option><option value="30" data-t="%s min" data-n="30"></option></select></label>
+    <label class="item"><div>Video solo in Wi-Fi<div class="dim">Le foto arrivano comunque</div></div><input type="checkbox" id="s-wifi_only"></label>
+    <label class="item" id="l-gallery"><div>Salva i video in Galleria<div class="dim">In File li trovi in Movies/Remote Cam</div></div><input type="checkbox" id="s-gallery"></label>
+    <label class="item"><div>Cancellazione automatica<div class="dim">Toglie gli avvisi vecchi, anche dalla Galleria. I preferiti restano sempre</div></div>
+      <select id="s-keep_days"><option value="0">Mai</option><option value="7" data-t="Dopo %s giorni" data-n="7"></option><option value="30" data-t="Dopo %s giorni" data-n="30"></option><option value="90" data-t="Dopo %s giorni" data-n="90"></option></select></label>
+    <label class="item"><div>Lingua</div><select id="s-lang"></select></label>
+    <div class="item"><div>Spazio occupato</div><span id="usage"></span></div>
+  </div>
+  <h2>Account</h2>
+  <div class="box"><div class="item"><div id="acct"></div><button class="btn soft" id="out">Esci</button></div></div>
+  <p class="dim" id="mediaerr"></p>
+  <button class="btn soft" id="ucheck" style="width:100%;margin-top:20px">Cerca aggiornamenti</button>
+  <p class="dim" id="uinfo" role="status" style="text-align:center"></p>
+  <footer class="dim"><b>CrossRoad LAB</b><br><span id="ver"></span></footer>
+</main>
+
+<div id="sheet" role="dialog" aria-label="Avviso" hidden><div class="in">
+  <div class="bar"><button class="ic" id="back" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span id="pos" style="flex:1;text-align:center"></span>
+    <button class="ic" id="prev" aria-label="Precedente"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+    <button class="ic" id="next" aria-label="Successivo"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <button class="ic" id="fav" aria-label="Preferito"><svg viewBox="0 0 24 24"><path d="M12 4l2.5 5.2 5.5.8-4 4 1 5.6-5-2.7-5 2.7 1-5.6-4-4 5.5-.8z"/></svg></button></div>
+  <div id="stage"></div><div id="info"></div>
+</div></div>
+
+<div id="upd" role="dialog" aria-modal="true" aria-labelledby="ut" hidden><div class="in">
+  <h1 id="ut"></h1><div id="unotes"></div>
+  <p id="umsg" class="note" role="status" hidden></p>
+  <div id="ubar" class="prog" hidden><i></i></div>
+  <div class="acts"><button class="btn soft" id="ulater">Più tardi</button><button class="btn" id="ugo">Aggiorna</button></div>
+</div></div>
+
+<nav id="nav" hidden>
+  <button data-v="alerts"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 21h4"/></svg>Avvisi<u id="badge" hidden></u></button>
+  <button data-v="live"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12" rx="3"/><path d="M15 11l6-3v8l-6-3z"/></svg>In diretta</button>
+  <button data-v="cams"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="7"/><circle cx="12" cy="10" r="2.5"/><path d="M8 21h8"/></svg>Telecamere</button>
+  <button data-v="set"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Impostazioni</button>
+</nav>
+
+<script>
+const $=id=>document.getElementById(id), A=window.Android, X="/*TESTI*/";
+const T=(k,...a)=>(X.map[k]??k).split('%s').reduce((o,p,i)=>o+(a[i-1]??'')+p);
+document.documentElement.lang=X.lang;if(X.lang==='ar')document.documentElement.dir='rtl';
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const k=n.nodeValue.trim();if(k&&X.map[k]&&n.parentNode.tagName!=='SCRIPT')n.nodeValue=n.nodeValue.replace(k,()=>X.map[k])}
+document.querySelectorAll('[aria-label]').forEach(e=>e.setAttribute('aria-label',T(e.getAttribute('aria-label'))));
+document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T(e.dataset.t,e.dataset.n));
+$('s-lang').innerHTML=`<option value="">${T('Automatica')}</option>`+X.langs.map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('')}
+let queue=null,S={},view='alerts',items=[],cur=null,filter={uid:'',kind:'',day:'',fav:''},wasRunning=false,lastSync=0;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const hm=(t,s)=>new Date(t).toLocaleTimeString(X.lang,{hour:'2-digit',minute:'2-digit',second:s?'2-digit':undefined});
+const cam=u=>(S.cameras.find(c=>c.uid===u)||{name:''}).name;
+async function get(p,q){const u=new URLSearchParams(Object.entries(q||{}).filter(e=>e[1]));return (await fetch('api/'+p+'?'+u)).json()}
+async function post(p,b){const r=await fetch('api/'+p,{method:'POST',body:JSON.stringify(b||{})}),j=await r.json();if(!r.ok)throw Error(j.error);return j}
+function ago(s){if(!s)return T('Mai aggiornato');const m=Math.round(Date.now()/6e4-s/60);
+  return m<1?T('Aggiornato adesso'):m<60?T('Aggiornato %s min fa',m):T('Ultimo aggiornamento: %s',new Date(s*1000).toLocaleString(X.lang,{dateStyle:'short',timeStyle:'short'}))}
+
+function drawUpdate(){const u=S.update,on=!!u&&(!u.later||u.busy);$('upd').hidden=!on;if(!on)return;
+  $('ut').textContent=T('Nuova versione %s',u.version);$('unotes').textContent=u.notes.replace(/^#+ */gm,'').replace(/^[-*] /gm,'• ').replace(/[*`]/g,'').trim();
+  $('ubar').hidden=!u.busy;$('ubar').firstChild.style.width=u.percent+'%';$('ugo').disabled=u.busy;$('ugo').textContent=u.busy?u.percent+'%':T('Aggiorna');$('ulater').hidden=u.busy;
+  const m=u.busy?T("Scarico l'aggiornamento"):u.message;$('umsg').hidden=!m;$('umsg').textContent=m;
+  if(u.busy)setTimeout(refresh,600)}
+async function refresh(){
+  S=await get('state');drawUpdate();
+  $('login').hidden=S.logged_in;$('nav').hidden=!S.logged_in;
+  for(const v of['alerts','live','cams','set'])$('v-'+v).hidden=!S.logged_in||v!==view;
+  if(!S.logged_in){if(!$('ac').value)$('ac').value=S.account;return}
+  document.querySelectorAll('nav button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+  $('status').textContent=S.running?(S.progress||T('Aggiorno'))+'… '+S.percent+'%':ago(S.last_sync);
+  $('sync').disabled=S.running;$('load').hidden=!S.running;$('load').firstChild.style.width=S.percent+'%';$('sync').classList.toggle('on',S.running);
+  const un=S.cameras.reduce((n,c)=>n+c.unseen,0);$('badge').hidden=!un;$('badge').textContent=un>99?'99+':un;drawTop();
+  $('nof').hidden=!A||!S.settings.notify||A.notificationsOn();
+  $('err').hidden=!S.error;$('err').textContent=S.error;
+  $('bat').hidden=!A||A.batteryFree();
+  if((wasRunning&&!S.running)||S.last_sync!==lastSync){lastSync=S.last_sync;await load();view==='cams'&&drawCams();view==='live'&&drawLive()}
+  const shots=S.cameras.map(c=>c.seen_live).join();if(shots!==shotSig){shotSig=shots;view==='cams'&&drawCams();view==='live'&&drawLive()}
+  wasRunning=S.running;
+}
+async function load(){
+  if(items.length>80&&scrollY>200)return;           // non si perde il punto mentre si scorre
+  const[l,d]=await Promise.all([get('alerts',filter),get('days',filter)]);items=l;
+  $('days').innerHTML=dayBtn('',T('Tutti'),d.reduce((n,x)=>n+x.n,0))+d.map(x=>dayBtn(x.day,dayName(x.day,1),x.n)).join('');
+  chips('kinds','kind',[['',T('Tutto')],['*',T('Preferiti')]].concat(S.kinds.map(k=>[k,S.labels[k]])));
+  draw();
+}
+function dayName(day,short){const t=new Date(day+'T12:00'),n=Math.round((new Date().setHours(12,0,0,0)-t)/864e5);
+  return n===0?T('Oggi'):n===1?T('Ieri'):short?t.getDate()+' '+t.toLocaleDateString(X.lang,{month:'short'}):(x=>x[0].toUpperCase()+x.slice(1))(t.toLocaleDateString(X.lang,{weekday:'long',day:'numeric',month:'long'}))}
+const when=t=>T('%s alle %s',dayName(new Date(t-new Date(t).getTimezoneOffset()*6e4).toISOString().slice(0,10),1),hm(t)),lastOf=c=>c.last?when(c.last):T('Nessun avviso');
+// anteprima: ultima immagine vista in diretta, altrimenti l'ultima foto di un avviso
+const preview=c=>c.seen_live?`<img alt="" src="media/camera/${encodeURIComponent(c.uid)}?v=${c.seen_live}">`:c.shot?`<img alt="" src="media/photo/${c.shot}">`:'';
+let topSig='',shotSig='';
+function drawTop(){
+  const h=S.cameras.map(c=>`<button class="cam" data-uid="${esc(c.uid)}" aria-pressed="${filter.uid===c.uid}">${c.shot?`<img alt="" src="media/photo/${c.shot}">`:''}${c.online?'':`<span class="off">${T('Non collegata')}</span>`}${c.unseen?`<span class="un">${c.unseen>99?'99+':c.unseen}</span>`:''}<span class="nm"><b>${esc(c.name)}</b><small>${lastOf(c)}</small></span></button>`).join('');
+  const n=S.cameras.filter(c=>!filter.uid||c.uid===filter.uid).reduce((n,c)=>n+c.unseen,0);
+  if(h+n===topSig)return;topSig=h+n;$('cams').innerHTML=h;
+  $('play').hidden=!n;$('play').querySelector('span').textContent=T('Guarda i nuovi (%s)',n);
+}
+const dayBtn=(v,a,b)=>`<button class="day" data-day="${v}" aria-pressed="${filter.day===v}"><b>${a}</b><span>${b}</span></button>`;
+function chips(id,key,o){$(id).innerHTML=o.map(([v,n])=>`<button class="chip" data-key="${key}" data-v="${esc(v)}" aria-pressed="${v==='*'?!!filter.fav:!(key==='kind'&&filter.fav)&&filter[key]===v}">${esc(n)}</button>`).join('')}
+function draw(){
+  let h='',last='';
+  for(const a of items){
+    if(a.day!==last){last=a.day;h+=`<div class="hour">${dayName(a.day)}</div>`}
+    h+=`<button class="ev${a.seen?'':' new'}" data-id="${a.id}"><span class="th">${a.photo?`<img loading="lazy" alt="" src="media/photo/${a.id}">`:''}${a.video?'<i></i>':''}</span><span class="t"><strong>${esc(S.labels[a.kind])}</strong><time>${hm(a.time,1)}</time><span class="dim"> · ${esc(cam(a.uid))}</span>${a.fav?'<span class="dim"> ★</span>':''}</span></button>`}
+  $('list').innerHTML=h||`<div class="empty"><p><b>${T(S.running?'Sto scaricando gli avvisi':'Nessun avviso qui')}</b></p><p class="dim">${T(S.running?'La prima volta può servire qualche minuto.':Object.values(filter).some(Boolean)?'Tocca di nuovo la telecamera o scegli Tutto per togliere i filtri.':'Quando una telecamera rileva qualcosa lo trovi in questa pagina.')}</p></div>`;
+  $('more').hidden=!items.length||items.length%80;
+}
+const on=c=>T(c.online?'Collegata':'Non collegata');
+function drawCams(){$('camlist').innerHTML=S.cameras.map(c=>`<div class="cc"><div class="shot">${preview(c)}</div><div class="item"><div><b>${esc(c.name)}</b><div class="dim">${on(c)}${c.ssid?' · Wi-Fi '+esc(c.ssid):''}${c.ip?' · '+esc(c.ip):''}</div><div class="dim">${T('Avvisi salvati: %s',c.n)}</div></div><button class="btn soft" data-go="${esc(c.uid)}">${T('Avvisi')}</button></div>${S.live?`<div class="item"><button class="btn" style="width:100%" data-live="${esc(c.uid)}">${T('Guarda in diretta')}</button></div>`:''}<label class="item"><div>${T('Notifiche di questa telecamera')}</div><input type="checkbox" data-uid="${esc(c.uid)}" ${c.notify?'checked':''}></label></div>`).join('')||`<p class="dim">${T('Nessuna telecamera in questo account.')}</p>`}
+function drawLive(){$('nolive').hidden=S.live;$('livelist').innerHTML=S.live?S.cameras.map(c=>`<button class="lv${c.online?'':' off'}" data-live="${esc(c.uid)}" aria-label="${esc(T('Guarda in diretta')+' '+c.name)}">${preview(c)}<i></i><span><b>${esc(c.name)}</b><small>${on(c)}${c.seen_live?' · '+when(c.seen_live):''}</small></span></button>`).join('')||`<p class="dim">${T('Nessuna telecamera in questo account.')}</p>`:''}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-live]');b&&A&&A.live(b.dataset.live)});
+async function drawSet(){$('l-gallery').hidden=!S.can_gallery;for(const k of['notify','wifi_only','gallery'])$('s-'+k).checked=S.settings[k];for(const k of['interval','keep_days','lang'])$('s-'+k).value=S.settings[k];
+  $('acct').textContent=S.account+' · '+T({EU:'Europa',USA:'Stati Uniti',SEA:'Asia'}[S.region]||'');$('ver').textContent='Remote Cam, '+T('versione %s',S.version);$('nst').textContent=T(A&&!A.notificationsOn()?'Spente nelle impostazioni di Android':"Arriva con l'ultima foto salvata");$('mediaerr').textContent=S.media_error;
+  const b=(await get('usage')).bytes;$('usage').textContent=b>1e9?(b/1e9).toLocaleString(X.lang,{maximumFractionDigits:1})+' GB':Math.round(b/1e6)+' MB'}
+async function show(v){view=v;await refresh();v==='cams'&&drawCams();v==='live'&&drawLive();v==='set'&&drawSet();scrollTo(0,0)}
+
+async function openAlert(id){
+  if(!S.labels)S=await get('state');
+  const a=await get('alert',{id});if(!a)return;cur=a;const L=queue||items.map(x=>x.id).reverse(),q=L.indexOf(id),i=items.findIndex(x=>x.id===id);
+  $('sheet').hidden=false;document.body.style.overflow='hidden';
+  $('next').disabled=q<0||q>=L.length-1;$('prev').disabled=q<1;$('pos').textContent=queue?(q+1)+' di '+L.length:'';$('fav').setAttribute('aria-pressed',!!a.fav);
+  const ts=(a.video||'').endsWith('.ts'),st=$('stage');
+  if(a.video&&!ts){st.innerHTML=`<video controls autoplay playsinline ${a.photo?`poster="media/photo/${id}"`:''} src="media/video/${id}"></video>`;
+    st.firstChild.onerror=()=>{$('vnote').hidden=false};st.firstChild.onended=()=>{if(queue&&cur&&cur.id===id)step(1)}}
+  else st.innerHTML=a.photo?`<img alt="" src="media/photo/${id}">`:`<span>${T('Foto non disponibile')}</span>`;
+  const w=a.video?'video':a.photo?'photo':'';
+  $('info').innerHTML=`<h1>${esc(S.labels[a.kind])}</h1><p>${new Date(a.time).toLocaleDateString(X.lang,{weekday:'long',day:'numeric',month:'long'})}, ${hm(a.time,1)}</p><p class="dim">${esc(cam(a.uid))}</p>${a.note?`<p>${esc(a.note)}</p>`:''}
+  <p class="note" id="vnote" ${a.video&&!ts?'hidden':''}>${T(a.video?'Questo video si apre con il lettore a schermo intero.':a.has_video?'Il video non è ancora sul telefono.':'Per questo avviso YI non ha fornito un video.')}</p>
+  <div class="acts">${a.video?`<button class="btn" data-act="play">${T('Schermo intero')}</button>`:a.has_video?`<button class="btn" data-act="retry">${T('Scarica il video')}</button>`:''}
+  ${w?`<button class="btn soft" data-act="share" data-w="${w}">${T('Condividi')}</button>${(a.video||'')[0]==='/'?'':`<button class="btn soft" data-act="save" data-w="${w}">${T('Salva in Galleria')}</button>`}`:''}<button class="btn soft" data-act="delete" style="color:var(--warn)">${T('Elimina')}</button></div>`;
+  if(!a.seen){post('seen',{id});if(i>=0){items[i].seen=1;draw()}}
+}
+function closeSheet(){$('sheet').hidden=true;$('stage').innerHTML='';document.body.style.overflow='';cur=null;queue=null;refresh()}
+function goBack(){if(cur){closeSheet();return true}if(S.logged_in&&view!=='alerts'){show('alerts');return true}return false}
+// function e non const: MainActivity la cerca in window
+function onShow(){return refresh()}
+const step=n=>{const L=queue||items.map(x=>x.id).reverse(),i=L.indexOf(cur.id);if(i>=0&&L[i+n])openAlert(L[i+n])};
+
+$('lf').onsubmit=async e=>{e.preventDefault();const b=e.submitter||e.target.querySelector('.btn');b.disabled=true;b.textContent=T('Accesso in corso');$('lerr').hidden=true;
+  try{await post('login',{account:$('ac').value,password:$('pw').value,region:$('rg').value});$('pw').value='';view='alerts';await refresh();await load()}
+  catch(x){$('lerr').textContent=x.message;$('lerr').hidden=false}b.disabled=false;b.textContent=T('Entra')};
+$('sync').onclick=async()=>{await post('sync');setTimeout(refresh,200)};
+$('nav').onclick=e=>{const b=e.target.closest('button');b&&show(b.dataset.v)};
+$('days').onclick=e=>{const b=e.target.closest('button');if(b){filter.day=b.dataset.day;items=[];const x=$('days').scrollLeft;load().then(()=>$('days').scrollLeft=x)}};
+$('cams').onclick=e=>{const b=e.target.closest('.cam');if(b){filter.uid=filter.uid===b.dataset.uid?'':b.dataset.uid;items=[];drawTop();load()}};
+for(const id of['kinds'])$(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;const v=b.dataset.v;
+  if(b.dataset.key==='kind'){filter.fav=v==='*'?'1':'';filter.kind=v==='*'?'':v}else filter.uid=v;items=[];const x=$(id).scrollLeft;load().then(()=>$(id).scrollLeft=x)};
+$('list').onclick=e=>{const b=e.target.closest('.ev');b&&openAlert(b.dataset.id)};
+$('more').onclick=async()=>{const n=await get('alerts',{...filter,before:items.at(-1).time});items=items.concat(n);draw();if(n.length<80)$('more').hidden=true};
+$('camlist').onclick=async e=>{const b=e.target.closest('[data-go]');if(b){filter={uid:b.dataset.go,kind:'',day:'',fav:''};items=[];await show('alerts');load()}};
+$('camlist').onchange=e=>post('camera',{uid:e.target.dataset.uid,notify:e.target.checked});
+for(const k of['notify','wifi_only','gallery','interval','keep_days'])$('s-'+k).onchange=e=>post('settings',{[k]:e.target.type==='checkbox'?e.target.checked:e.target.value});
+$('s-lang').onchange=async e=>{await post('settings',{lang:e.target.value});location.hash='set';location.reload()};
+$('ugo').onclick=async()=>{$('ugo').disabled=true;await post('update');refresh()};
+$('ulater').onclick=async()=>{await post('update_later');refresh()};
+$('ucheck').onclick=async()=>{const b=$('ucheck');b.disabled=true;$('uinfo').textContent='';try{await post('update_check');await refresh();if(!S.update)$('uinfo').textContent=T("L'app è aggiornata")}catch(x){$('uinfo').textContent=x.message}b.disabled=false};
+$('out').onclick=async()=>{if(confirm(T("Uscire dall'account? Gli avvisi già salvati restano sul telefono."))){await post('logout');refresh()}};
+$('back').onclick=closeSheet;$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);
+let sx=0,sy=0;$('stage').ontouchstart=e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY};
+$('stage').ontouchend=e=>{const t=e.changedTouches[0],b=$('stage').getBoundingClientRect(),x=t.clientX-sx;if(sy<b.bottom-56&&Math.abs(x)>60&&Math.abs(t.clientY-sy)<50)step(x<0?1:-1)};
+$('play').firstElementChild.onclick=async()=>{const l=await get('queue',{uid:filter.uid,unseen:1});if(l.length){queue=l;openAlert(l[0])}else{filter.day=filter.kind=filter.fav='';$('list').querySelector('.new')?.scrollIntoView({block:'center'})}};
+$('seenall').onclick=async()=>{await post('seen_all',{uid:filter.uid});items.forEach(x=>{if(!filter.uid||x.uid===filter.uid)x.seen=1});draw();refresh()};
+$('test').onclick=()=>{if(!A)return;A.notificationsOn()?A.testNotification():A.openNotifications()};
+$('fav').onclick=async()=>{cur.fav=cur.fav?0:1;await post('fav',{id:cur.id,on:cur.fav});$('fav').setAttribute('aria-pressed',!!cur.fav);const x=items.find(y=>y.id===cur.id);if(x){x.fav=cur.fav;draw()}};
+$('info').onclick=async e=>{const b=e.target.closest('[data-act]');if(!b)return;const id=cur.id,w=b.dataset.w;
+  if(b.dataset.act==='play')A?A.play(id):$('stage').firstChild.requestFullscreen?.();
+  if(b.dataset.act==='share')A&&A.share(id,w);if(b.dataset.act==='save')A&&A.save(id,w);
+  if(b.dataset.act==='retry'){b.disabled=true;b.textContent=T('Aggiorno');await post('retry',{id});for(let i=0;i<30&&cur&&cur.id===id;i++){await new Promise(r=>setTimeout(r,2000));const a=await get('alert',{id});if(a&&a.video){openAlert(id);return}if(!(await get('state')).running&&i>2)break}
+    if(cur&&cur.id===id){b.disabled=false;b.textContent=T('Riprova')}}
+  if(b.dataset.act==='delete'&&confirm(T('Eliminare foto e video di questo avviso dal telefono, anche dalla Galleria?'))){await post('delete',{id});items=items.filter(x=>x.id!==id);draw();closeSheet()}};
+if(location.hash==='#set'){history.replaceState(0,'',location.pathname);show('set')}else refresh();setInterval(()=>document.hidden||refresh().catch(()=>{}),3000);
+</script>
+</body>
+</html>

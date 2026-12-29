@@ -1,0 +1,131 @@
+Deutsch
+Mit demselben Konto wie in der YI-Home-App anmelden.
+Passwort
+Region des Kontos
+Automatisch finden
+Europa
+USA
+Asien
+Anmelden
+Anmeldung läuft
+Das Passwort geht nur an die YI-Server. Auf dem Handy bleibt eine verschlüsselte Version, um sich nach Ablauf der Sitzung neu anzumelden.
+Meldungen
+Live
+Kameras
+Einstellungen
+Nach neuen Meldungen suchen
+Android kann das Speichern bei ausgeschaltetem Bildschirm stoppen.
+Im Hintergrund erlauben
+Benachrichtigungen sind in den Android-Einstellungen deaktiviert.
+Aktivieren
+Neue ansehen (%s)
+Als gesehen markieren
+Ältere anzeigen
+Alle
+Alles
+Favoriten
+Heute
+Gestern
+Offline
+Online
+Keine Meldungen
+%s um %s
+Nie aktualisiert
+Gerade aktualisiert
+Vor %s Min. aktualisiert
+Letzte Aktualisierung: %s
+Aktualisiere
+Meldungen werden geladen
+Beim ersten Mal kann es einige Minuten dauern.
+Hier gibt es keine Meldungen
+Tippe erneut auf die Kamera oder wähle Alles, um die Filter zu entfernen.
+Wenn eine Kamera etwas erkennt, findest du es auf dieser Seite.
+Keine Kameras in diesem Konto.
+Live ansehen
+Benachrichtigungen dieser Kamera
+Gespeicherte Meldungen: %s
+Benachrichtigungen
+Eine Meldung mit Foto bei jedem neuen Ereignis
+Benachrichtigung testen
+Testen
+Kommt mit dem zuletzt gespeicherten Foto
+In den Android-Einstellungen deaktiviert
+Prüfen alle
+Im Ruhezustand kann Android dies auf etwa 10 Minuten verlängern
+%s Min.
+Videos nur über WLAN
+Fotos werden immer geladen
+Videos in der Galerie speichern
+In Dateien unter Movies/Remote Cam
+Automatisches Löschen
+Entfernt alte Meldungen, auch aus der Galerie. Favoriten bleiben immer
+Nie
+Nach %s Tagen
+Belegter Speicher
+Sprache
+Automatisch
+Konto
+Abmelden
+Version %s
+Schließen
+Vorherige
+Nächste
+Favorit
+Vollbild
+Teilen
+In Galerie speichern
+Löschen
+Video laden
+Erneut versuchen
+Dieses Video öffnet sich im Vollbild-Player.
+Das Video ist noch nicht auf dem Handy.
+YI hat für diese Meldung kein Video bereitgestellt.
+Foto nicht verfügbar
+Foto und Video dieser Meldung vom Handy löschen, auch aus der Galerie?
+Abmelden? Gespeicherte Meldungen bleiben auf dem Handy.
+Bestätigen
+Abbrechen
+Bewegung
+Person
+Gesicht
+Weinen
+Ungewöhnliches Geräusch
+Fahrzeug
+Tier
+Türklingel
+Sturz
+Paket
+Meldung
+Foto %s von %s
+Video %s von %s
+Testbenachrichtigung
+So kommen die Meldungen der Kameras an.
+Netzwerk nicht erreichbar
+Der YI-Server meldet einen Fehler (%s)
+YI hat die Anmeldung abgelehnt (Code %s). Prüfe E-Mail, Passwort und Region.
+Verbindung zur Kamera
+Verbunden, warte auf Video
+Die Kamera antwortet nicht. Prüfe, ob sie an und mit dem WLAN verbunden ist.
+Die Kamera ist nicht mit dem Internet verbunden.
+Zu viele Personen sehen diese Kamera an.
+Verbindung unterbrochen (Code %s).
+Verbunden, aber es kommt kein Video.
+Die Kamera hat das Passwort abgelehnt.
+Die Kamera hat die Liveansicht beendet: Vielleicht schaut gerade jemand anderes zu.
+Diese Kamera hat eine PIN: Entferne sie in der YI-App, um sie hier zu sehen.
+Installiere für die Liveansicht auch die offizielle YI-Home-App auf dem Handy und komm dann zurück.
+Das Handy kann dieses Video nicht öffnen
+Datei noch nicht geladen
+In der Galerie gespeichert, Album Remote Cam
+Speichern fehlgeschlagen
+Kamerameldungen werden gespeichert
+Ton
+Erstelle zuerst das Konto und registriere die Kameras mit der offiziellen YI-Home-App.
+Neue Version %s
+Aktualisieren
+Später
+Nach Updates suchen
+Die App ist aktuell
+Update wird geladen
+Erlaube Remote Cam, Updates zu installieren, und tippe dann erneut auf Aktualisieren.
+Update fehlgeschlagen

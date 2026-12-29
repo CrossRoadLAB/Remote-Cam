@@ -1,0 +1,131 @@
+English
+Sign in with the same account as the YI Home app.
+Password
+Account region
+Find automatically
+Europe
+United States
+Asia
+Sign in
+Signing in
+Your password is only sent to YI's servers. An encrypted version stays on the phone to sign back in when the session expires.
+Alerts
+Live
+Cameras
+Settings
+Check for new alerts
+Android may stop saving when the screen is off.
+Allow in background
+Notifications are turned off in Android settings.
+Turn on
+Watch new (%s)
+Mark as seen
+Show earlier
+All
+Everything
+Favourites
+Today
+Yesterday
+Offline
+Online
+No alerts
+%s at %s
+Never updated
+Updated just now
+Updated %s min ago
+Last update: %s
+Updating
+Downloading alerts
+The first time may take a few minutes.
+No alerts here
+Tap the camera again or choose Everything to clear the filters.
+When a camera detects something, you'll find it on this page.
+No cameras in this account.
+Watch live
+Notifications from this camera
+Saved alerts: %s
+Notifications
+An alert with a photo for each new event
+Test notification
+Test
+Arrives with the last saved photo
+Turned off in Android settings
+Check every
+When the phone is idle, Android may stretch this to about 10 minutes
+%s min
+Videos on Wi-Fi only
+Photos are always downloaded
+Save videos to Gallery
+In Files you'll find them in Movies/Remote Cam
+Automatic deletion
+Removes old alerts, from the Gallery too. Favourites are always kept
+Never
+After %s days
+Storage used
+Language
+Automatic
+Account
+Sign out
+version %s
+Close
+Previous
+Next
+Favourite
+Full screen
+Share
+Save to Gallery
+Delete
+Download video
+Try again
+This video opens in the full-screen player.
+The video isn't on the phone yet.
+YI didn't provide a video for this alert.
+Photo not available
+Delete this alert's photo and video from the phone, including the Gallery?
+Sign out? Alerts already saved stay on the phone.
+Confirm
+Cancel
+Motion
+Person
+Face
+Crying
+Unusual sound
+Vehicle
+Animal
+Doorbell
+Fall
+Package
+Alert
+Photo %s of %s
+Video %s of %s
+Test notification
+Camera alerts will look like this.
+Network unreachable
+The YI server returned an error (%s)
+YI refused the sign-in (code %s). Check email, password and region.
+Connecting to the camera
+Connected, waiting for video
+The camera isn't responding. Check that it's on and connected to Wi-Fi.
+The camera isn't connected to the Internet.
+Too many people are watching this camera.
+Connection lost (code %s).
+Connected, but no video is arriving.
+The camera rejected the password.
+The camera ended the live view: someone else may be watching.
+This camera has a PIN: remove it in the YI app to watch it here.
+For live view, also install the official YI Home app on this phone, then come back.
+The phone can't open this video
+File not downloaded yet
+Saved to Gallery, Remote Cam album
+Saving failed
+Saving camera alerts
+Sound
+First create the account and register your cameras with the official YI Home app.
+New version %s
+Update
+Later
+Check for updates
+The app is up to date
+Downloading the update
+Allow Remote Cam to install updates, then tap Update again.
+Update failed

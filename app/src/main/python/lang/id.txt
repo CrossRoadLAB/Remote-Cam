@@ -1,0 +1,131 @@
+Bahasa Indonesia
+Masuk dengan akun yang sama seperti aplikasi YI Home.
+Kata sandi
+Wilayah akun
+Cari otomatis
+Eropa
+Amerika Serikat
+Asia
+Masuk
+Sedang masuk
+Kata sandi hanya dikirim ke server YI. Versi terenkripsi disimpan di ponsel untuk masuk kembali saat sesi berakhir.
+Peringatan
+Langsung
+Kamera
+Pengaturan
+Cari peringatan baru
+Android dapat menghentikan penyimpanan saat layar mati.
+Izinkan di latar belakang
+Notifikasi dimatikan di pengaturan Android.
+Aktifkan
+Tonton yang baru (%s)
+Tandai sudah dilihat
+Tampilkan sebelumnya
+Semua
+Semuanya
+Favorit
+Hari ini
+Kemarin
+Offline
+Online
+Tidak ada peringatan
+%s pukul %s
+Belum pernah diperbarui
+Baru saja diperbarui
+Diperbarui %s mnt lalu
+Pembaruan terakhir: %s
+Memperbarui
+Mengunduh peringatan
+Pertama kali bisa memakan beberapa menit.
+Tidak ada peringatan di sini
+Ketuk lagi kamera atau pilih Semuanya untuk menghapus filter.
+Saat kamera mendeteksi sesuatu, Anda akan melihatnya di halaman ini.
+Tidak ada kamera di akun ini.
+Tonton langsung
+Notifikasi kamera ini
+Peringatan tersimpan: %s
+Notifikasi
+Peringatan dengan foto untuk setiap kejadian baru
+Uji notifikasi
+Uji
+Datang dengan foto terakhir yang disimpan
+Dimatikan di pengaturan Android
+Periksa setiap
+Saat ponsel diam, Android dapat memperpanjangnya hingga sekitar 10 menit
+%s mnt
+Video hanya lewat Wi-Fi
+Foto selalu diunduh
+Simpan video ke Galeri
+Di File ada di Movies/Remote Cam
+Hapus otomatis
+Menghapus peringatan lama, juga dari Galeri. Favorit selalu disimpan
+Tidak pernah
+Setelah %s hari
+Ruang terpakai
+Bahasa
+Otomatis
+Akun
+Keluar
+versi %s
+Tutup
+Sebelumnya
+Berikutnya
+Favorit
+Layar penuh
+Bagikan
+Simpan ke Galeri
+Hapus
+Unduh video
+Coba lagi
+Video ini dibuka di pemutar layar penuh.
+Video belum ada di ponsel.
+YI tidak menyediakan video untuk peringatan ini.
+Foto tidak tersedia
+Hapus foto dan video peringatan ini dari ponsel, termasuk Galeri?
+Keluar? Peringatan tersimpan tetap ada di ponsel.
+Konfirmasi
+Batal
+Gerakan
+Orang
+Wajah
+Tangisan
+Suara tidak biasa
+Kendaraan
+Hewan
+Bel pintu
+Jatuh
+Paket
+Peringatan
+Foto %s dari %s
+Video %s dari %s
+Notifikasi uji
+Peringatan kamera akan tampil seperti ini.
+Jaringan tidak terjangkau
+Server YI mengembalikan kesalahan (%s)
+YI menolak masuk (kode %s). Periksa email, kata sandi, dan wilayah.
+Menghubungkan ke kamera
+Terhubung, menunggu video
+Kamera tidak merespons. Pastikan menyala dan terhubung ke Wi-Fi.
+Kamera tidak terhubung ke internet.
+Terlalu banyak orang menonton kamera ini.
+Koneksi terputus (kode %s).
+Terhubung, tetapi video tidak datang.
+Kamera menolak kata sandi.
+Kamera menutup siaran: mungkin orang lain sedang menonton.
+Kamera ini memiliki PIN: hapus di aplikasi YI untuk menontonnya di sini.
+Untuk siaran langsung, pasang juga aplikasi resmi YI Home di ponsel, lalu kembali ke sini.
+Ponsel tidak dapat membuka video ini
+File belum diunduh
+Disimpan ke Galeri, album Remote Cam
+Gagal menyimpan
+Menyimpan peringatan kamera
+Suara
+Buat dulu akun dan daftarkan kamera dengan aplikasi resmi YI Home.
+Versi baru %s
+Perbarui
+Nanti
+Cari pembaruan
+Aplikasi sudah terbaru
+Mengunduh pembaruan
+Izinkan Remote Cam memasang pembaruan, lalu ketuk Perbarui lagi.
+Pembaruan gagal
