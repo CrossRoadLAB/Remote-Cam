@@ -1,2 +1,2 @@
-- Corretto il riquadro che lampeggiava all'apertura dell'app: i permessi si chiedono una volta sola
-- Fixed the box that flashed when opening the app: permissions are now requested only once
+- Gli aggiornamenti si cercano ogni volta che apri l'app e il pop-up compare da solo
+- Updates are checked every time you open the app, and the pop-up appears by itself

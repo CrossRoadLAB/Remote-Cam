@@ -347,7 +347,7 @@ def test_anteprima_dalla_diretta(env):
 
 
 # ---------------------------------------------------------------- aggiornamenti
-import io, updater
+import io, types, updater
 
 @pytest.fixture
 def github(tmp_path, monkeypatch):
@@ -377,3 +377,11 @@ def test_versioni(github, monkeypatch):
     net, st, u = github; u.check()
     for v, new in (("2.1", True), ("2.2", False), ("2.10", False), ("1.9", True)):
         monkeypatch.setattr(host, "version", lambda v=v: v); assert bool(u.pending()) == new
+
+def test_aggiornamento_all_apertura(github, monkeypatch):
+    net, st, u = github; u.check(); now = time.time(); old = {**net["rel"], "tag_name": "v2.3"}; net["rel"] = old
+    u.opened(); time.sleep(.2); assert net["hits"] == 1                                   # appena controllato
+    monkeypatch.setattr(updater, "time", types.SimpleNamespace(time=lambda: now + 700)); assert u.check() and net["hits"] == 1
+    u.opened(); until(lambda: u.state()["version"] == "2.3"); assert net["hits"] == 2      # riaperta dopo 10 minuti
+    u.later(); assert u.state()["later"]
+    monkeypatch.setattr(updater, "time", types.SimpleNamespace(time=lambda: now + 700 + 25 * 3600)); assert not u.state()["later"]

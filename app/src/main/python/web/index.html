@@ -281,7 +281,9 @@ async function openAlert(id){
 function closeSheet(){$('sheet').hidden=true;$('stage').innerHTML='';document.body.style.overflow='';cur=null;queue=null;refresh()}
 function goBack(){if(cur){closeSheet();return true}if(S.logged_in&&view!=='alerts'){show('alerts');return true}return false}
 // function e non const: MainActivity la cerca in window
-function onShow(){return refresh()}
+// L'app e' tornata davanti: si cercano aggiornamenti, e il pop-up esce appena c'e' la risposta
+function opened(){post('opened').then(()=>setTimeout(refresh,2500)).catch(()=>{})}
+function onShow(){opened();return refresh()}
 const step=n=>{const L=queue||items.map(x=>x.id).reverse(),i=L.indexOf(cur.id);if(i>=0&&L[i+n])openAlert(L[i+n])};
 
 $('lf').onsubmit=async e=>{e.preventDefault();const b=e.submitter||e.target.querySelector('.btn');b.disabled=true;b.textContent=T('Accesso in corso');$('lerr').hidden=true;
@@ -316,7 +318,7 @@ $('info').onclick=async e=>{const b=e.target.closest('[data-act]');if(!b)return;
   if(b.dataset.act==='retry'){b.disabled=true;b.textContent=T('Aggiorno');await post('retry',{id});for(let i=0;i<30&&cur&&cur.id===id;i++){await new Promise(r=>setTimeout(r,2000));const a=await get('alert',{id});if(a&&a.video){openAlert(id);return}if(!(await get('state')).running&&i>2)break}
     if(cur&&cur.id===id){b.disabled=false;b.textContent=T('Riprova')}}
   if(b.dataset.act==='delete'&&confirm(T('Eliminare foto e video di questo avviso dal telefono, anche dalla Galleria?'))){await post('delete',{id});items=items.filter(x=>x.id!==id);draw();closeSheet()}};
-if(location.hash==='#set'){history.replaceState(0,'',location.pathname);show('set')}else refresh();setInterval(()=>document.hidden||refresh().catch(()=>{}),3000);
+if(location.hash==='#set'){history.replaceState(0,'',location.pathname);show('set')}else refresh();opened();setInterval(()=>document.hidden||refresh().catch(()=>{}),3000);
 </script>
 </body>
 </html>

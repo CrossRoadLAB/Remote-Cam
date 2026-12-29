@@ -129,6 +129,8 @@ class App:
             s.x("UPDATE alerts SET seen=1 WHERE id=?", b["id"])
         elif what == "update":
             self.updater.start()
+        elif what == "opened":
+            self.updater.opened()
         elif what == "update_later":
             self.updater.later()
         elif what == "update_check":

@@ -17,7 +17,9 @@ from i18n import t
 REPO = "CrossRoadLAB/Remote-Cam"
 API = "https://api.github.com/repos/%s/releases/latest" % REPO
 DOWNLOADS = "https://github.com/%s/releases/download/" % REPO
-EVERY = 6 * 3600
+EVERY = 6 * 3600          # in background
+ON_OPEN = 10 * 60         # quando si apre l'app (GitHub accetta 60 richieste l'ora)
+REMIND = 24 * 3600        # dopo "Piu' tardi"
 MAX_SIZE = 200 * 1024 * 1024
 
 
@@ -44,9 +46,9 @@ class Updater:
         u = self.store.get("update")
         return u if u and numbers(u["version"]) > numbers(host.version()) else None
 
-    def check(self, force=False):
+    def check(self, force=False, every=EVERY):
         """Ritorna True se il controllo e' riuscito (anche quando non c'e' niente di nuovo)."""
-        if not force and time.time() - self.store.get("update_checked", 0) < EVERY:
+        if not force and time.time() - self.store.get("update_checked", 0) < every:
             return True
         try:
             with _open(API) as r:
@@ -64,18 +66,24 @@ class Updater:
         self.store.set("update_checked", int(time.time()))
         return True
 
+    def opened(self):
+        """L'app e' appena stata aperta: controlla senza farla aspettare."""
+        threading.Thread(target=self.check, kwargs={"every": ON_OPEN}, daemon=True).start()
+
     def state(self):
         u = self.pending()
         if not u:
             return None
         return {"version": u["version"], "notes": u["notes"], "busy": self.busy,
                 "percent": self.percent, "message": self.message,
-                "later": self.store.get("update_later", "") == u["version"]}
+                "later": self.store.get("update_later", "") == u["version"]
+                and time.time() - self.store.get("update_later_time", 0) < REMIND}
 
     def later(self):
         u = self.pending()
         if u:
             self.store.set("update_later", u["version"])
+            self.store.set("update_later_time", int(time.time()))
 
     def start(self):
         if not self.busy and self.pending():
