@@ -6,7 +6,7 @@ plugins {
 }
 
 // L'unico numero da cambiare per pubblicare un aggiornamento (due parti: 2.1, 2.2 ...).
-val appVersion = "2.1"
+val appVersion = "2.2"
 
 // Chiave di firma, mai dentro il progetto: variabili d'ambiente su GitHub, un file nella
 // cartella dell'utente sul PC. Senza chiave si compila con quella di prova.

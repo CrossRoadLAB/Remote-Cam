@@ -9,6 +9,8 @@ import android.app.NotificationManager;
 import android.content.ContentUris;
 import android.content.ContentValues;
 import android.content.Intent;
+import android.content.SharedPreferences;
+import android.content.pm.PackageManager;
 import android.database.Cursor;
 import android.net.Uri;
 import android.os.Build;
@@ -31,6 +33,8 @@ import java.io.File;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.nio.file.Files;
+import java.util.List;
+import java.util.ArrayList;
 
 public class MainActivity extends Activity {
     private WebView web;
@@ -72,13 +76,7 @@ public class MainActivity extends Activity {
         });
         setContentView(web);
         pendingAlert = getIntent().getStringExtra("alert");
-        if (Build.VERSION.SDK_INT >= 33) {
-            // I video servono a riconoscere quelli gia' in Galleria dopo una reinstallazione.
-            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS,
-                    Manifest.permission.READ_MEDIA_VIDEO}, 1);
-        } else {
-            requestPermissions(new String[]{Manifest.permission.READ_EXTERNAL_STORAGE}, 1);
-        }
+        askPermissions();
         new Thread(() -> {
             try {
                 String u = Host.start(this);
@@ -92,6 +90,34 @@ public class MainActivity extends Activity {
                         .setMessage(String.valueOf(e)).setPositiveButton("Chiudi", null).show());
             }
         }).start();
+    }
+
+    /**
+     * Ogni permesso si chiede una volta sola. Richiederlo a ogni avvio, dopo un rifiuto, fa
+     * lampeggiare la finestra di Android, che si chiude da sola.
+     */
+    private void askPermissions() {
+        // I video servono a riconoscere quelli gia' in Galleria dopo una reinstallazione.
+        String[] wanted = Build.VERSION.SDK_INT >= 33
+                ? new String[]{Manifest.permission.POST_NOTIFICATIONS, Manifest.permission.READ_MEDIA_VIDEO}
+                : new String[]{Manifest.permission.READ_EXTERNAL_STORAGE};
+        SharedPreferences asked = getSharedPreferences("permessi", MODE_PRIVATE);
+        List<String> missing = new ArrayList<>();
+        for (String p : wanted) {
+            if (checkSelfPermission(p) != PackageManager.PERMISSION_GRANTED && !asked.getBoolean(p, false)) {
+                missing.add(p);
+            }
+        }
+        if (!missing.isEmpty()) requestPermissions(missing.toArray(new String[0]), 1);
+    }
+
+    @Override
+    public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
+        super.onRequestPermissionsResult(code, permissions, results);
+        // Con una richiesta interrotta l'elenco e' vuoto: si richiede al prossimo avvio.
+        SharedPreferences.Editor asked = getSharedPreferences("permessi", MODE_PRIVATE).edit();
+        for (String p : permissions) asked.putBoolean(p, true);
+        asked.apply();
     }
 
     @Override
